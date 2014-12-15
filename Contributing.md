@@ -5,3 +5,8 @@
 5. Create new Pull Request
 
 Also, if you wish to ask questions or participate further, email the [GeoBlacklight Working Group](https://groups.google.com/forum/#!forum/geoblacklight-working-group) at geoblacklight-working-group@googlegroups.com.
+
+## Open Issues
+
+* See https://github.com/geoblacklight/geoblacklight/issues
+* See https://github.com/geoblacklight/geoblacklight-schema/issues
