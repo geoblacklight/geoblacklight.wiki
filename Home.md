@@ -24,8 +24,3 @@ More coming soon!
 * Download KML
 * Built-in sample Solr 4.x index
 * Search history
-
-## TODO
-
-* See https://github.com/geoblacklight/geoblacklight/issues
-* See https://github.com/geoblacklight/geoblacklight-schema/issues
