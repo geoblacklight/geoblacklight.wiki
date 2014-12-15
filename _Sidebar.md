@@ -1,2 +1,4 @@
-* [Home](Home)
-* [Installation](Installation)
+1. [Home](Home)
+2. [Installation](Installation)
+3. [Contributing](Contributing)
+4. [Development](Development)
