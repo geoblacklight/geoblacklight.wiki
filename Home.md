@@ -8,17 +8,18 @@ communities. We're actively looking for community input and development partners
 
 ## Features
 
-* Text and spatial search with scoring formula
+* Text and spatial search with ranking
 * Facet by institution, year, publisher, data type, access, format
 * Facet by place, subject
-* Sort by relevance, year, publisher, title
-* Results list view icons and snippets
-* Detail map view for WMS features
-* Detail map view feature inspection
+* Results list view with icons, snippets, and map view of bounding boxes
+* Spatial search on map in result list
+* Detail map view for WMS features with feature inspection
 * IIIF scanned map viewer
-* Slugs
-* Results list map view of bounding boxes
-* Download Shapefile
-* Download KML
-* Built-in sample Solr 4.x index
-* Search history
+* Download original Shapefile/GeoTIFF
+* Download generated Shapefile/GeoTIFF/KML/GeoJSON
+* Built-in sample Solr 4.7+ index
+* Built on top of [Blacklight platform](http://projectblacklight.org)
+  * Search history
+  * Bookmark layers
+  * Share link via email
+  * Sort by relevance, year, title
