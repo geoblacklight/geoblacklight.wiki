@@ -1,4 +1,4 @@
-# Geoblacklight
+# GeoBlacklight
 
 GeoBlacklight is a world-class discovery platform for geospatial (GIS) holdings. It
 is an open collaborative project aiming to build off of the successes
