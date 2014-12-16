@@ -8,5 +8,7 @@ Also, if you wish to ask questions or participate further, email the [GeoBlackli
 
 ## Open Issues
 
-* See https://github.com/geoblacklight/geoblacklight/issues
-* See https://github.com/geoblacklight/geoblacklight-schema/issues
+For a list of open issues, see:
+
+* https://github.com/geoblacklight/geoblacklight/issues
+* https://github.com/geoblacklight/geoblacklight-schema/issues
