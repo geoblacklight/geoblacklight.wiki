@@ -23,3 +23,4 @@ communities. We're actively looking for community input and development partners
   * Bookmark layers
   * Share link via email
   * Sort by relevance, year, title
+  * Customizable skin and facets
