@@ -1,8 +1,8 @@
 To install a development instance of GeoBlacklight follow these instructions.
 
-Clone the repository (using `--recurse`)
+Clone the repository
 
-    git clone --recurse git@github.com:geoblacklight/geoblacklight.git
+    git clone git@github.com:geoblacklight/geoblacklight.git
 
 Download and configure `jetty` to run Solr
 
