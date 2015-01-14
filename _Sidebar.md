@@ -1,4 +1,5 @@
 1. [**Home**](Home)
-2. [**Installation**](Installation)
-3. [**Contributing**](Contributing)
-4. [**Development**](Development)
+1. [**Installation**](Installation)
+1. [**Customization**](Customization)
+1. [**Contributing**](Contributing)
+1. [**Development**](Development)
