@@ -9,7 +9,7 @@ Download and configure `jetty` to run Solr
     rake jetty:download jetty:unzip
     rake geoblacklight:configure_jetty
 
-Create a test app (created at `/spec/internal`)
+Create a test app (created at `.internal_test_app`)
 
     rake engine_cart:generate
 
@@ -19,7 +19,7 @@ Boot `jetty`
 
 Boot GeoBlacklight test app
 
-    cd spec/internal
+    cd .internal_test_app
     rake geoblacklight:solr:seed # to load sample documents into jetty Solr instance
     rails server
 
