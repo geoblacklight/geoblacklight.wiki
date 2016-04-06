@@ -1,4 +1,4 @@
-GeoBlacklight supports adding customized Leaflet plugin controls to the maps. This can useful for adding a [geocoding](http://leafletjs.com/plugins#geocoding) or [fullscreen](http://leafletjs.com/plugins#fullscreen-controls).
+GeoBlacklight supports adding customized Leaflet plugin controls to the maps. This can useful for adding a [geocoding](http://leafletjs.com/plugins#geocoding) or [fullscreen](http://leafletjs.com/plugins#fullscreen-controls). This guide will walkthrough adding the [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen) control plugin.
 
 ## Add required Javascript and CSS
 To add a custom control, first make sure that you require the needed JavaScript and/or CSS styles in your GeoBlacklight application.
@@ -86,3 +86,4 @@ GeoBlacklight.Controls.Fullscreen = function() {
 
 You should now have a working fullscreen button in your application!
 
+![GeoBlacklight WMS viewer with Fullscreen plugin](https://cloud.githubusercontent.com/assets/1656824/14321740/5270d6f4-fbcf-11e5-92f5-dbfe00a7d5a4.png)
