@@ -5,3 +5,4 @@
 ## Remove from CatalogController
 
 # Add rsolr dep?
+# Add updated settings to file
