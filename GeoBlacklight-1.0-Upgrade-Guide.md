@@ -6,3 +6,4 @@
 
 # Add rsolr dep?
 # Add updated settings to file
+# search_history_path
