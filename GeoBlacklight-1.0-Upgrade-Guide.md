@@ -4,4 +4,4 @@
 
 ## Remove from CatalogController
 
-# 
+# Add rsolr dep?
