@@ -44,4 +44,11 @@ config.index.document_presenter_class = Geoblacklight::DocumentPresenter
 ```
 
  - Use the newly configured Solr fields from the `settings.yml` file (optional).
+ - Use the autocomplete feature from Blacklight
+
+```ruby
+    # Configuration for autocomplete suggestor
+    config.autocomplete_enabled = true
+    config.autocomplete_path = 'suggest'
+```
 
