@@ -7,7 +7,7 @@ Clone the repository
 Download and configure `jetty` to run Solr
 
     rake jetty:download jetty:unzip
-    rake geoblacklight:configure_jetty
+    rake geoblacklight:configure_solr
 
 Create a test app (created at `.internal_test_app`)
 
