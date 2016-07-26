@@ -7,7 +7,7 @@ To install Solr (with jetty)
     $ cd app-name
     $ rake jetty:download
     $ rake jetty:unzip
-    $ rake geoblacklight:configure_jetty
+    $ rake geoblacklight:configure_solr
     
 ## Usage
 
