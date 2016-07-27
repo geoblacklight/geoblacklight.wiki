@@ -1,5 +1,3 @@
-# Configuring Leaflet for retina displays
-
 GeoBlacklight allows implementers to configure the way in which basemaps and tile layers (WMS) are displayed on high pixel density 'retina' screens. When retina detection settings are enabled, Leaflet will request larger tiles to take advantage of the increased resolution.
 
 ## Tile layers
