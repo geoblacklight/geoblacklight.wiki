@@ -24,7 +24,7 @@ To configure the stock CartoDB basemaps for higher resolution display you will h
 
 <img width="195" alt="basemap" src="https://cloud.githubusercontent.com/assets/784196/17187370/9343a206-53fe-11e6-9239-0500564d831b.png">
 
-Now, copy the contents of the [Geoblacklight basemaps.js file](https://raw.githubusercontent.com/geoblacklight/geoblacklight/master/app/assets/javascripts/geoblacklight/basemaps.js) into your new file. Set `detectRetina` to `true` on any basemaps for which you want to enable retina. Your file should look something like this:
+Now copy the contents of the [Geoblacklight basemaps.js file](https://raw.githubusercontent.com/geoblacklight/geoblacklight/master/app/assets/javascripts/geoblacklight/basemaps.js) into your new file. On any basemaps that you want to enable retina, set `detectRetina` to `true` Your file should look something like this:
 
 ```
 // basemaps
