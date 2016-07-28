@@ -52,3 +52,6 @@ config.index.document_presenter_class = Geoblacklight::DocumentPresenter
     config.autocomplete_path = 'suggest'
 ```
 
+## Schema updates
+
+The Solr `schema.xml` file now uses `layer_slug_s` as the primary key for the index. Since we deprecated the `uuid` field in the schema, we recommend rebuilding your Solr index with the latest `schema.xml` configuration.
