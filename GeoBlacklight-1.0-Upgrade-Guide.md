@@ -54,4 +54,4 @@ config.index.document_presenter_class = Geoblacklight::DocumentPresenter
 
 ## Schema updates
 
-The Solr `schema.xml` file now uses `layer_slug_s` as the primary key for the index. Since we deprecated the `uuid` field in the schema, we recommend rebuilding your Solr index with the latest `schema.xml` configuration.
+The Solr `schema.xml` file now [uses](https://github.com/geoblacklight/geoblacklight/blob/master/schema/solr/conf/schema.xml#L3) `layer_slug_s` as the primary key for the index. Since we deprecated the `uuid` field in the schema, we recommend rebuilding your Solr index with the latest `schema.xml` configuration.
