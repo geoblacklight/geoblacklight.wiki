@@ -25,5 +25,6 @@ A slug identifies a layer in, ideally, human-readable keywords. This value is vi
 
 ## Resources
 
+* The current version of the schema as [documentation](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md) and a [JSON Schema](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.json) file.
 * An earlier version of this schema and the motivations behind its design is published in the Code4Lib Journal: "[A Metadata Schema for Geospatial Resource Discovery Use Cases](http://journal.code4lib.org/articles/9710)"
 * [GeoCombine](https://github.com/OpenGeoMetadata/GeoCombine) is a toolkit for schema generation and transformations.
