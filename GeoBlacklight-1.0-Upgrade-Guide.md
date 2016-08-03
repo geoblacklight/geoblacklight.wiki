@@ -23,7 +23,7 @@ https://github.com/sul-dlss/earthworks/pull/308/commits/e8eec4303fef23a16a0f8e95
 
 If you previously subclassed or created your own SearchBuilder, you may need to change that. If not, you should be ok.
 
-https://github.com/sul-dlss/earthworks/pull/308/commits/0f8cb587dca4da77b623188206bb7a1e40c64d8e
+https://github.com/sul-dlss/earthworks/pull/308/commits/b8facebb67acc4d23ec7fc319b9c0c544ce76edc
 
 ## Add updated settings to file
 
@@ -31,7 +31,7 @@ New settings have been added to the GeoBlacklight `settings.yml` file. New setti
  - metadata fields can now be set and customized
  - Options for the Leaflet map can now be applied via settings
 
-https://github.com/sul-dlss/earthworks/pull/308/commits/ce6af29599ca28b01c96f65235369311d3770dfc
+https://github.com/sul-dlss/earthworks/pull/308/commits/df7144c1391b7c80eb7b5c2f8a03088da1617f64
 
 ## Updating CatalogController
 
