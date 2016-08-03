@@ -26,9 +26,13 @@ A **slug** identifies a layer in, ideally, human-readable keywords. This value i
 
 A key question is _how_ you will write or generate metadata for your layers that conforms to the GeoBlacklight schema. There are many approaches. One approach is to enter in the metadata natively in the GeoBlacklight schema, or similar, format. Another approach is to transform metadata in another standard like ISO 19139 or FGDC into the GeoBlacklight schema using a tool.
 
+Note that [OpenGeoMetadata](https://github.com/OpenGeoMetadata) has metadata for thousands of layers held at a variety of institutions. That is a great place to start! There's plenty of examples of real metadata.
+
+#### Practice at Stanford
+
 At Stanford, we use the latter approach and transform [our metadata records](https://github.com/OpenGeoMetadata/edu.stanford.purl) from ISO 19139 to GeoBlacklight. We natively author our metadata in ESRI ArcCatalog and then transform into ISO 19139. Our library catalog software uses MODS so we transform ISO 19139 into MODS, as well as into GeoBlacklight for [our GeoBlacklight catalog](https://earthworks.stanford.edu/).
 
-Note that [OpenGeoMetadata](https://github.com/OpenGeoMetadata) has metadata for thousands of layers held at a variety of institutions. That is a great place to start! There's plenty of examples of real metadata.
+![Metadata Workflow](images/metadata_workflow.png)
 
 ## Resources
 
