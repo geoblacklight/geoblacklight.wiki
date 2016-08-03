@@ -15,7 +15,7 @@ Also see: https://github.com/projectblacklight/blacklight/releases/tag/v6.0.0 "R
 
 Blacklight now requires this to be specified in a consuming application's `Gemfile`
 
-https://github.com/sul-dlss/earthworks/pull/308/commits/7267070a9731a795af5c3a60ce9d4160e6934329
+https://github.com/sul-dlss/earthworks/pull/308/commits/e8eec4303fef23a16a0f8e956108fe2d4b3f714f
 
 # GeoBlacklight updates
 
