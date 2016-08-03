@@ -24,7 +24,7 @@ A **slug** identifies a layer in, ideally, human-readable keywords. This value i
 
 ## Writing Metadata
 
-A key question is _how_ you will write or generate metadata for your layers that conforms to the GeoBlacklight schema. There are many approaches. One approach is to enter in the metadata natively in the GeoBlacklight schema, or similar, format. Another approach is to transform metadata in another standard like ISO 19139 or FGDC into the GeoBlacklight schema using a tool.
+A key question is _how_ you will write or generate metadata for your layers that conforms to the GeoBlacklight schema. There are many approaches. One approach is to enter in the metadata natively in the GeoBlacklight schema, or similar, format. Another approach is to transform metadata in another standard like ISO 19139 or FGDC into the GeoBlacklight schema using a tool. In this case, you typically have an authoratative metadata format, like in ISO 19139, and then derivative transformations into other standards like GeoBlacklight Schema.
 
 Note that [OpenGeoMetadata](https://github.com/OpenGeoMetadata) has metadata for thousands of layers held at a variety of institutions. That is a great place to start! There's plenty of examples of real metadata.
 
@@ -33,6 +33,10 @@ Note that [OpenGeoMetadata](https://github.com/OpenGeoMetadata) has metadata for
 At Stanford, we use the latter approach and transform [our metadata records](https://github.com/OpenGeoMetadata/edu.stanford.purl) from ISO 19139 to GeoBlacklight. We natively author our metadata in ESRI ArcCatalog and then transform into ISO 19139. Our library catalog software uses MODS so we transform ISO 19139 into MODS, as well as into GeoBlacklight for [our GeoBlacklight catalog](https://earthworks.stanford.edu/).
 
 ![Metadata Workflow](images/metadata_workflow.png)
+
+#### Example Metadata for Layer
+
+Take, for example, the [metadata for this layer](https://github.com/OpenGeoMetadata/edu.stanford.purl/tree/master/rf/385/pb/1942). It has the [ISO 19139](https://github.com/OpenGeoMetadata/edu.stanford.purl/blob/master/rf/385/pb/1942/iso19139.xml) version of the metadata, along with the Feature Catalog (in [ISO 19110](https://github.com/OpenGeoMetadata/edu.stanford.purl/blob/master/rf/385/pb/1942/iso19110.xml)). We also have the transformation into [MODS](https://github.com/OpenGeoMetadata/edu.stanford.purl/blob/master/rf/385/pb/1942/mods.xml) and to [GeoBlacklight](https://github.com/OpenGeoMetadata/edu.stanford.purl/blob/master/rf/385/pb/1942/geoblacklight.json), as well as a [preview image](https://github.com/OpenGeoMetadata/edu.stanford.purl/blob/master/rf/385/pb/1942/preview.jpg).
 
 ## Resources
 
