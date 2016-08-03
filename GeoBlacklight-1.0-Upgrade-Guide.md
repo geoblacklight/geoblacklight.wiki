@@ -3,11 +3,11 @@
 ## Update Routes
 Make sure you update your routes to use the new Blacklight 6 format. GeoBlacklight has also been updated to use a similar format.
 
-https://github.com/sul-dlss/earthworks/pull/308/commits/e646993943cf06bcf40e83483aaf356c152366af
+https://github.com/sul-dlss/earthworks/pull/308/commits/7ad23ba1e4b73e7320066dec6e0417f108d513a4
 
 You will probably need to update the names of several of the Blacklight routes. Some of them now use named paths.
 
-https://github.com/sul-dlss/earthworks/pull/308/commits/b577136abf8fc44a157d6ff1c9136d6dafc1e2eb
+https://github.com/sul-dlss/earthworks/pull/308/commits/b71543f2133a7dd3d19472c48d7e5005c0e9d290
 
 Also see: https://github.com/projectblacklight/blacklight/releases/tag/v6.0.0 "Routing Changes"
 
