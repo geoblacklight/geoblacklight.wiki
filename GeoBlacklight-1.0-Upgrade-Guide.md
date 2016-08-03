@@ -33,6 +33,25 @@ New settings have been added to the GeoBlacklight `settings.yml` file. New setti
 
 https://github.com/sul-dlss/earthworks/pull/308/commits/df7144c1391b7c80eb7b5c2f8a03088da1617f64
 
+## Update geoblacklight.js
+
+Make sure your application's `geoblacklight.js` file requires all the needed modules:
+
+see: https://github.com/geoblacklight/geoblacklight/blob/master/lib/generators/geoblacklight/templates/geoblacklight.js
+
+```javascript
+//= require geoblacklight/geoblacklight
+//= require geoblacklight/basemaps
+//= require geoblacklight/controls
+//= require geoblacklight/viewers
+//= require geoblacklight/modules
+//= require geoblacklight/downloaders
+//= require leaflet-iiif
+//= require esri-leaflet
+//= require readmore.min
+```
+
+
 ## Updating CatalogController
 
 Update your catalog_controller.rb file to:
