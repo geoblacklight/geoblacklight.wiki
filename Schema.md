@@ -29,7 +29,7 @@ These metadata are recommended to enable extra GeoBlacklight features, like prev
 
 * Description (`dc_description_s`)
 * Geometry type (`layer_geom_type_s`)
-* External References (`dct_references_s`)
+* [External Services](https://github.com/geoblacklight/geoblacklight/wiki/Schema#external-services) (`dct_references_s`)
 * Layer Identifier for external services (`layer_id_s`)
 
 ### Optional
