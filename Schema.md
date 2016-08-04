@@ -26,7 +26,7 @@ These metadata are required for the core GeoBlacklight features.
 
 ```json
 {
-  "geoblacklight_version": "1.0"
+  "geoblacklight_version": "1.0",
   "dc_identifier_s": "http://purl.stanford.edu/rf385pb1942",
   "layer_slug_s": "stanford-rf385pb1942",
   "dc_title_s": "Census Places, 1990 - San Francisco Bay Area, California",
