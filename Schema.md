@@ -20,6 +20,21 @@ These metadata are required for the core GeoBlacklight features.
 * Bounding box (`solr_geom`)
 * Holding Institution (`dct_provenance_s`)
 * Rights (`dc_rights_s`)
+* Schema Version (`geoblacklight_version`)
+
+#### Example
+
+```json
+{
+  "geoblacklight_version": "1.0"
+  "dc_identifier_s": "http://purl.stanford.edu/rf385pb1942",
+  "layer_slug_s": "stanford-rf385pb1942",
+  "dc_title_s": "Census Places, 1990 - San Francisco Bay Area, California",
+  "dc_rights_s": "Public",
+  "dct_provenance_s": "Stanford",
+  "solr_geom": "ENVELOPE(-123.174941, -121.520451, 38.818479, 36.975699)"
+}
+```
 
 ### Recommended, but Optional
 
