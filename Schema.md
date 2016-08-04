@@ -130,7 +130,7 @@ Take, for example, the [metadata for this layer](https://github.com/OpenGeoMetad
 
 ## Validating Metadata
 
-The [current version](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md) of the schema is available as a [JSON-Schema file](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.json). This file format provides support for data validation via a [variety of tools](http://json-schema.org).
+The [current version](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md) of the schema is available as a [JSON-Schema file](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.json). This file format provides support for data validation via a [variety of tools](http://json-schema.org). [GeoCombine](https://github.com/OpenGeoMetadata/GeoCombine) also has a `.valid?` method that makes using these tools simple.
 
 ## Resources
 
