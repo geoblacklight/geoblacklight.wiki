@@ -16,8 +16,8 @@ See the [current version](https://github.com/geoblacklight/geoblacklight/blob/ma
 
 These metadata are required for the core GeoBlacklight features.
 
-* Identifier (`dc_identifier_s`)
-* Slug (`layer_slug_s`)
+* [Identifier](https://github.com/geoblacklight/geoblacklight/wiki/Schema#identifiers-vs-slugs) (`dc_identifier_s`)
+* [Slug](https://github.com/geoblacklight/geoblacklight/wiki/Schema#identifiers-vs-slugs) (`layer_slug_s`)
 * Title (`dc_title_s`)
 * Bounding box (`solr_geom`)
 * Holding Institution (`dct_provenance_s`)
