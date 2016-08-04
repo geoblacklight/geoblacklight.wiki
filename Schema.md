@@ -64,7 +64,7 @@ A **slug** identifies a layer in, ideally, human-readable keywords. This value i
 
 ## External Services
 
-The field `dct_references_s` defines external services and references using the [CatInterOp](https://github.com/OSGeo/Cat-Interop) approach. `dct_references_s` contains a serialized JSON array of key/value pairs, with keys representing XML namespace URI's and values the URL, for example:
+The field `dct_references_s` defines external services and references using the [CatInterOp](https://github.com/OSGeo/Cat-Interop) approach. The field value is a serialized JSON array of key/value pairs, with keys representing XML namespace URI's and values the URL, for example:
 
 ```xml
 <field name="dct_references_s">
@@ -80,7 +80,7 @@ The field `dct_references_s` defines external services and references using the 
 </field>
 ```
 
-#### Types of external references and features they enable in GeoBlacklight
+This table shows the various types of external references and features they enable in GeoBlacklight:
 
 Type | Reference URI | Enables in GeoBlacklight
 ---- | ------------- | ------------------------
