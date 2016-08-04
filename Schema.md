@@ -8,6 +8,46 @@ The entire schema is organized around "layers" as the unit of description. Each 
 
 > A layer is a specific unit of data that contains a set of geospatial features, a metadata description, and a feature catalog. For example, a census layer would have the geometries of census tracts and the demographic results within each tract. -- from [Hardy & Durante (2014)](http://journal.code4lib.org/articles/9710)
 
+## Fields
+
+See the [current version](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md) of the schema for field descriptions and values.
+
+### Required
+
+These metadata are required for the core GeoBlacklight features.
+
+* Identifier (`dc_identifier_s`)
+* Slug (`layer_slug_s`)
+* Title (`dc_title_s`)
+* Bounding box (`solr_geom`)
+* Holding Institution (`dct_provenance_s`)
+* Rights (`dc_rights_s`)
+
+### Recommended, but Optional
+
+These metadata are recommended to enable extra GeoBlacklight features, like preview and download, and to improve the user experience.
+
+* Description (`dc_description_s`)
+* Geometry type (`layer_geom_type_s`)
+* External References (`dct_references_s`)
+* Layer Identifier for external services (`layer_id_s`)
+
+### Optional
+
+These metadata are primarly used for faceting and to improve the user experience.
+
+* Author(s) (`dc_creator_sm`)
+* Collection (`dct_isPartOf_sm`)
+* Date(s) for layer data (`dct_temporal_sm`)
+* File format (`dc_format_s`)
+* Issued date (`dct_issued_dt`)
+* Language (`dc_language_s`)
+* Originating Layer data (`dc_source_sm`)
+* Placename(s) (`dct_spatial_sm`)
+* Publisher (`dc_publisher_s`)
+* Subject(s) (`dc_subject_sm`)
+* Type (`dc_type_s`)
+
 ## Identifiers vs. Slugs
 
 An **identifier** is a unique identifier for layer as a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). It should be globally unique across all institutions, assumed not to be end-user visible, and is usually of the form `http://institution/id`. Some examples of identifiers include:
