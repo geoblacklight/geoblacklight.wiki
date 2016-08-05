@@ -2,12 +2,10 @@ To bootstrap a new GeoBlacklight Rails application
 
     $ rails new app-name -m https://raw.githubusercontent.com/geoblacklight/geoblacklight/master/template.rb
     
-To install Solr (with jetty)
+Then:
 
     $ cd app-name
-    $ rake jetty:download
-    $ rake jetty:unzip
-    $ rake geoblacklight:configure_solr
+    $ rake geoblacklight:server
     
 ## Usage
 
