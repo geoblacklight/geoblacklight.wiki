@@ -61,7 +61,7 @@ These metadata are primarly used for faceting and to improve the user experience
 * Subject(s) (`dc_subject_sm`)
 * Type (`dc_type_s`)
 
-## Identifiers vs. Slugs
+## Identifiers vs. Slugs vs. Layer_ID
 
 An **identifier** is a unique identifier for layer as a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). It should be globally unique across all institutions, assumed not to be end-user visible, and is usually of the form `http://institution/id`. Some examples of identifiers include:
 
@@ -74,6 +74,12 @@ A **slug** identifies a layer in, ideally, human-readable keywords. This value i
 * `india-map`
 * `stanford-andhra-pradesh-village-boundaries`
 * `stanford-aa111bb2222` (valid, but not ideal as it's not human-readable)
+
+A **layer ID** (`layer_id_s`) identifies a layer in the WxS web services. This value is only used _when_ you have WxS services listed in your external references (`dct_references_s`). Some examples of values include:
+
+* `sde:SDE_DATA.CI_F7PROVINCES_1995`
+* `UCB:elev_100ft_polygon`
+* `aa111bb2222 `
 
 ## External Services
 
