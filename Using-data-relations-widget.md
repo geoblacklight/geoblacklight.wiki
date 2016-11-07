@@ -4,7 +4,7 @@ To make use of this, we have introduced support for a "source" field in GeoBlack
 
 The responsibility of this field is to point to a parent document (a document from which the current one is derived). The value should be the `layer_slug_s` of that parent (or parents), which also resides in your catalog. No modifications need to be made to the parent record in order to point back towards the derived records.
 
-Here is an example use of the `dc_source_sm` field:
+Here is an example use of the `dc_source_sm` field, from a GeoBlacklight schema record:
 ```json
   "dc_source_sm": [
     "nyu_2451_34635",
