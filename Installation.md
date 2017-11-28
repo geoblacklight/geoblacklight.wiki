@@ -11,7 +11,7 @@ Then:
 
 To deploy your own instances of GeoBlacklight, follow these steps:
 
-1. Build a [Solr](http://lucene.apache.org/solr/) 4.7+ index with [geoblacklight-schema](http://github.com/geoblacklight/geoblacklight-schema) documents. The geoblacklight-schema project has converters from FGDC or ISO 19139 to MODS and from MODS to GeoBlacklight. You can use these as a starting point to generate GeoBlacklight documents, or use [other means](https://github.com/geoblacklight/geoblacklight-schema/blob/master/examples/generate-example-doc.rb). Also, you can see examples of `geoblacklight.xml` Solr documents in Stanford's [OpenGeoMetadata repository](http://github.com/OpenGeoMetadata/edu.stanford.purl) -- for example, [here](https://github.com/OpenGeoMetadata/edu.stanford.purl/blob/master/bc/899/yk/4538/geoblacklight.xml).
+1. Build a [Solr](http://lucene.apache.org/solr/) 4.7+ index with [geoblacklight-schema](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md) documents. The [GeoCombine](https://github.com/OpenGeoMetadata/GeoCombine) project has converters from FGDC and ISO 19139 to GeoBlacklight. You can use these as a starting point to generate GeoBlacklight documents. Also, you can see examples of `geoblacklight.json` Solr documents in Stanford's [OpenGeoMetadata repository](http://github.com/OpenGeoMetadata/edu.stanford.purl) -- for example, [here](https://github.com/OpenGeoMetadata/edu.stanford.purl/blob/master/bc/899/yk/4538/geoblacklight.json).
 
 2. Configure your GeoBlacklight application's `config/blacklight.yml` to point to your Solr index.
 
