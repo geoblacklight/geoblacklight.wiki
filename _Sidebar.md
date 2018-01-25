@@ -8,5 +8,6 @@
     - [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
     - [Using the data relations widget](https://github.com/geoblacklight/geoblacklight/wiki/Using-data-relations-widget)
     - [Using the schema](https://github.com/geoblacklight/geoblacklight/wiki/Schema)
+    - [Adding index maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
 1. [**Contributing**](Contributing)
 1. [**Development**](Development)
