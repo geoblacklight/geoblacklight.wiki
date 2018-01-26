@@ -61,6 +61,18 @@ These metadata are primarly used for faceting and to improve the user experience
 * Subject(s) (`dc_subject_sm`)
 * Type (`dc_type_s`)
 
+### Custom Fields
+
+If an organization wishes to implement a custom metadata field for their GeoBlacklight instance, the naming schema should reference the organization and be developed as follows:
+
+`organization_element_name_solrfieldtype`
+
+Examples:
+* `stanford_rights_metadata_s`
+* `b1g_centroid_ss`
+* `nyu_addl_downloads_s`
+
+
 ## Identifiers vs. Slugs vs. Layer_ID
 
 An **identifier** is a unique identifier for layer as a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). It should be globally unique across all institutions, assumed not to be end-user visible, and is usually of the form `http://institution/id`. Some examples of identifiers include:
