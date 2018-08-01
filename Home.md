@@ -15,7 +15,7 @@ communities. We're actively looking for community input and development partners
 * Spatial search on map in result list
 * Detail map view for WMS features with feature inspection
 * IIIF scanned map viewer
-* Download original Shapefile/GeoTIFF
+* Download the original file (Shapefile, GeoTIFF, GeoJSON, Esri Geodatabase, GeoPackage, or other SQLite database)
 * Download generated Shapefile/GeoTIFF/KML/GeoJSON
 * Built-in sample Solr 4.7+ index
 * Built on top of [Blacklight platform](http://projectblacklight.org)
