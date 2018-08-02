@@ -25,7 +25,7 @@ Then, in another terminal window:
 rspec spec/
 ```
 
-## Boot Test App
+## Run Test App
 
 ```
 rake geoblacklight:server
