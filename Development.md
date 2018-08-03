@@ -37,7 +37,7 @@ rake geoblacklight:solr
 ```
 Then, in another terminal window:
 ```
-rails server
+rake engine_cart:server
 ```
 
 ## Browser Testing
