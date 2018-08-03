@@ -10,5 +10,7 @@
     - [Using the schema](https://github.com/geoblacklight/geoblacklight/wiki/Schema)
     - [Adding index maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
     - [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
+1. [**Support**](Support)
+    - [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
 1. [**Contributing**](Contributing)
 1. [**Development**](Development)
