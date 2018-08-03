@@ -5,6 +5,6 @@ Because GeoBlacklight was built using Ruby on Rails and Blacklight, many local c
 - [Using the data relations widget](https://github.com/geoblacklight/geoblacklight/wiki/Using-data-relations-widget)
 - [Using the schema](https://github.com/geoblacklight/geoblacklight/wiki/Schema)
 - [Adding Index Maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
-- [Switching default basemap] (https://github.com/geoblacklight/geoblacklight/wiki/basemaps)
+- [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
 
 For more information about customizing Blacklight, see the [Blacklight Wiki](https://github.com/projectblacklight/blacklight/wiki).
