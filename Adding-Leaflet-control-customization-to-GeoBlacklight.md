@@ -87,3 +87,138 @@ GeoBlacklight.Controls.Fullscreen = function() {
 You should now have a working fullscreen button in your application!
 
 ![GeoBlacklight WMS viewer with Fullscreen plugin](https://cloud.githubusercontent.com/assets/1656824/14321740/5270d6f4-fbcf-11e5-92f5-dbfe00a7d5a4.png)
+
+## Adding a Search Control
+
+Customizing Leaflet has certain limitations which can fortunately be overcome through the usage of plugins developed by third parties.  Leaflet provides the following listing of plugins for the library: https://leafletjs.com/plugins.html#search--popups
+
+### Downloading Leaflet Plugins
+Firstly, in order to integrate a plugin, the JavaScript source file(s) are downloaded into the `vendor/assets/javascripts` directory, where names are all in the lower case, with whitespace being replaced by dash characters (e. g. `vendor/assets/javascripts/esri-leaflet.js`)
+
+### Downloading JavaScript Source Files
+**Using `wget`**
+```
+wget -O vendor/assets/javascripts/leaflet-search.js https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.src.js
+```
+**Using `curl`**
+```
+curl -o vendor/assets/javascripts/leaflet-search.js https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.src.js
+```
+**For Production Builds**
+```
+wget -O vendor/assets/javascripts/leaflet-search.js https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.min.js
+```
+or
+```
+curl -o vendor/assets/javascripts/leaflet-search.js https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.min.js
+```
+
+### Downloading CSS Files
+**`wget`**
+```
+wget -O vendor/assets/stylesheets/leaflet-search.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.src.css
+
+wget -O vendor/assets/stylesheets/leaflet-search.mobile.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.mobile.src.css
+```
+**`curl`**
+```
+curl -o vendor/assets/stylesheets/leaflet-search.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.src.css
+
+curl -o vendor/assets/stylesheets/leaflet-search.mobile.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.mobile.src.css
+```
+**Production Builds**
+```
+wget -O vendor/assets/stylesheets/leaflet-search.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.min.css
+
+wget -O vendor/assets/stylesheets/leaflet-search.mobile.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.mobile.min.css
+```
+or
+```
+curl -o vendor/assets/stylesheets/leaflet-search.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.min.css
+
+curl -o vendor/assets/stylesheets/leaflet-search.mobile.css https://raw.githubusercontent.com/stefanocudini/leaflet-search/master/dist/leaflet-search.mobile.min.css
+```
+
+### Downloading Image Files
+```
+wget -O app/assets/images/loader.gif https://github.com/stefanocudini/leaflet-search/raw/master/images/loader.gif
+wget -O app/assets/images/search-icon-mobile.png https://github.com/stefanocudini/leaflet-search/raw/master/images/search-icon-mobile.png
+wget -O app/assets/images/search-icon.png https://github.com/stefanocudini/leaflet-search/raw/master/images/search-icon.png
+```
+or
+```
+curl -o app/assets/images/loader.gif https://github.com/stefanocudini/leaflet-search/raw/master/images/loader.gif
+curl -o app/assets/images/search-icon-mobile.png https://github.com/stefanocudini/leaflet-search/raw/master/images/search-icon-mobile.png
+curl -o app/assets/images/search-icon.png https://github.com/stefanocudini/leaflet-search/raw/master/images/search-icon.png
+```
+
+## Integrating Plugins into Leaflet
+Integrating a plugin varies depending upon precisely what is being used, but the general approach seems to often follow a pattern such as the following:
+```
+var searchLayer = L.layerGroup().addTo(map);
+//... adding data in searchLayer ...
+map.addControl( new L.Control.Search({layer: searchLayer}) );
+```
+...where the `map` Object invokes `addControl` using the search `L.Control` Object as an argument.
+
+### Configuring GeoBlacklight
+When integrating this GeoBlacklight, the approach above could modified by extending the previous example:
+
+```
+...
+  VIEWERS:
+      WMS:
+        CONTROLS:
+          - 'Opacity'
+          - 'Fullscreen'
+          - 'Search'
+...
+```
+
+```
+// In the application app/assets/javascripts/geoblacklight.js
+...
+//= require
+//= require leaflet-search
+
+GeoBlacklight.Controls.Search = function() {
+  this.map.addControl(new L.control.search({
+    url: 'http://nominatim.openstreetmap.org/search?format=json&q={s}',
+		jsonpParam: 'json_callback',
+		propertyName: 'display_name',
+		propertyLoc: ['lat','lon'],
+		marker: L.circleMarker([0,0], { radius: 30 }),
+		autoCollapse: true,
+		autoType: false,
+		minLength: 2
+  }));
+};
+```
+
+```
+// In the application app/assets/stylesheets/geoblacklight.scss
+/*
+*= require geoblacklight/application
+*= require leaflet-label
+*= require leaflet-search
+*= require leaflet-search.mobile
+*/
+
+// SCSS overrides for the default styles properties
+.leaflet-container {
+  .leaflet-control-search {
+    margin-top: 3.2rem;
+
+    .search-button {
+      background-image: image-url('search-icon-mobile');
+
+      &:hover {
+        background-image: image-url('search-icon-mobile');
+      }
+    }
+  }
+}
+```
+After refreshing your web browser, the map viewer should now have a search control integrated:
+
+<img width="893" alt="geoblacklight_issues_528_screenshot_0" src="https://user-images.githubusercontent.com/1443986/43652664-d5958160-9713-11e8-845f-445f322a8eea.png">
