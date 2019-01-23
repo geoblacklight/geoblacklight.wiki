@@ -3,6 +3,7 @@
 1. [**Home**](Home)
 1. [**Installation**](Installation)
     - [Upgrading to 1.0](GeoBlacklight-1.0-Upgrade-Guide)
+    - [Upgrading to 2.0](GeoBlacklight-2.0-Upgrade-Guide)
 1. [**Customization**](Customization)
     - [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
     - [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
