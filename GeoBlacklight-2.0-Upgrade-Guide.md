@@ -17,3 +17,52 @@ This is enabled within the `CatalogController` by setting `config.raw_endpoint.e
     ## @see https://lucene.apache.org/solr/guide/6_6/the-dismax-query-parser.html#TheDisMaxQueryParser-Theq.altParameter
     config.default_solr_params = {
 ```
+
+## Webpacker
+Rails currently offers the ability for one to manage JavaScript source files and package dependencies using the [Webpacker Gem](https://github.com/rails/webpacker).  By default, this is available for usage in GeoBlacklight, but not enabled.
+
+#### Requirements
+Webpacker requires that either [Yarn](https://yarnpkg.com/) or the [Node Package Manager](https://www.npmjs.com/) be installed in the environment where the GeoBlacklight implementation is deployed.
+
+#### Installing Webpacker
+From within the root directory path of the GeoBlacklight application, please execute the following:
+```
+bundle exec rails webpacker:install
+```
+
+This will create a number of directories and files, most notably:
+- package.json
+- app/javascript/packs/application.js
+
+Running `yarn install` or `npm install`, followed by `yarn upgrade`/`npm update` would be best in order to install and update any JavaScript dependencies.
+
+#### Adding packs
+In order to add JavaScript packs to a GeoBlacklight application, one should override the view template `app/views/layouts/blacklight/base.html.erb` with the following line:
+```ruby
+    <%= javascript_include_tag "application" %>
+    <%= javascript_pack_tag 'application' %>
+    <%= csrf_meta_tags %>
+    <%= content_for(:head) %>
+  </head>
+```
+
+For any new JS file added to `app/javascript/packs`, this will need to be added with a different name.  For example, `app/javascript/packs/my_new_script.js` would be added with:
+```ruby
+    <%= javascript_include_tag "application" %>
+    <%= javascript_pack_tag 'application' %>
+    <%= javascript_pack_tag 'my_new_script' %>
+    <%= csrf_meta_tags %>
+    <%= content_for(:head) %>
+  </head>
+```
+
+#### Running the Webpack server
+Release 2.0 uses the [Foreman Gem](https://rubygems.org/gems/foreman/) in order to run both the Rails server and Webpack development server in parallel.  This is useful for development environments where the Webpack dev. server listens for source file changes, and automatically recompiles packs.  A file (named `Procfile`) within the root path of the application should be created with the following content:
+```
+rails: bin/rails server --port=3000
+webpack: bin/webpack-dev-server
+```
+
+This can then be executed using `bundle exec foreman start`.
+
+For deployments to testing, staging, or production environments, it is perhaps preferred to simply precompile the Webpack builds.  This can be achieved with the task `bundle exec rails webpacker:compile`
