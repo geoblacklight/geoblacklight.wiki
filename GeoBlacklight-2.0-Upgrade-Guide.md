@@ -27,17 +27,17 @@ Webpacker requires that either [Yarn](https://yarnpkg.com/) or the [Node Package
 #### Installing Webpacker
 From within the root directory path of the GeoBlacklight application, please execute the following:
 ```
-bundle exec rails webpacker:install
+bundle exec rails generate geoblacklight:webpacker --force
 ```
 
 This will create a number of directories and files, most notably:
-- package.json
-- app/javascript/packs/application.js
+- `package.json`
+- `app/javascript/packs/application.js`
 
 Running `yarn install` or `npm install`, followed by `yarn upgrade`/`npm update` would be best in order to install and update any JavaScript dependencies.
 
 #### Adding packs
-In order to add JavaScript packs to a GeoBlacklight application, one should override the view template `app/views/layouts/blacklight/base.html.erb` with the following line:
+In order to add JavaScript packs to a GeoBlacklight application, one should override the view template `app/views/layouts/blacklight/base.html.erb` (provided in https://github.com/projectblacklight/blacklight/blob/v7.0.1/app/views/layouts/blacklight/base.html.erb) with the following line:
 ```ruby
     <%= javascript_include_tag "application" %>
     <%= javascript_pack_tag 'application' %>
