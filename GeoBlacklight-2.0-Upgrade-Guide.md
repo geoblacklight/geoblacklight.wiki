@@ -1,5 +1,31 @@
 # Blacklight 7 upgrades
 
+## Update User Model
+With the release of Blacklight 7, the `Blacklight::Utils` Module has been deprecated.  `User` Models must have the following removed:
+```ruby
+class User < ApplicationRecord
+  ## Please remove or comment this code:
+  ##
+  # if Blacklight::Utils.needs_attr_accessible?
+  #   attr_accessible :email, :password, :password_confirmation
+  # end
+
+  # Connects this user object to Blacklights Bookmarks.
+  include Blacklight::User
+  # Include default devise modules. Others available are:
+  # :confirmable, :lockable, :timeoutable, :trackable and :omniauthable
+  devise :database_authenticatable, :registerable,
+         :recoverable, :rememberable, :validatable
+
+  # Method added by Blacklight; Blacklight uses #to_s on your
+  # user class to get a user-displayable login/identifier for
+  # the account.
+  def to_s
+    email
+  end
+end
+```
+
 ## Update CatalogController
 Release 2.0 now provides adopters with the ability to request JSON representations of Solr Documents using the  path `/catalog/:id/raw`
 
