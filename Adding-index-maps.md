@@ -4,7 +4,7 @@
 "dct_references_s": "{\"https://openindexmaps.org\": \"https://gist.githubusercontent.com/mejackreed/4a44f1f7cc4fbb926068738e903a9e96/raw/fedfb0e599d647920f084627b7dca8f88a358757/stanford-fb897vt9938.geojson\"}",
 ```
 
-Index maps should be created using the [OpenIndexMaps](https://openindexmaps.github.io) specification.
+Index maps should be created using the [OpenIndexMaps](https://openindexmaps.org) specification.  In GeoBlacklight, the `label` property will be used for the tooltip that appears when the user hovers over a feature on the index map.
 
 ## Customizing index map display
 The index map preview can be customized by overriding the Handlebars template `index_map_info.hbs` and/or overriding the `GeoBlacklight.Util.indexMapTemplate` method.
