@@ -92,3 +92,10 @@ webpack: bin/webpack-dev-server
 This can then be executed using `bundle exec foreman start`.
 
 For deployments to testing, staging, or production environments, it is perhaps preferred to simply precompile the Webpack builds.  This can be achieved with the task `bundle exec rails webpacker:compile`
+
+## Dropped leaflet-rails; Vendorized a rails-savvy leaflet.js file
+
+To fix a Leaflet FeatureLayer asset path issue, we decided to remove leaflet-rails as a gem dependency. Instead of the gem, we're now using a slightly modified leaflet.js file in vendor/javascripts.
+
+For existing GBL installations, you will need to [remove the require leaflet-rails statement](https://github.com/geoblacklight/geoblacklight/commit/c65dab54a8b59f7a4a4c7c964fb2f21fd32657bb#diff-75f2c11ee17f1317e0fe69daff3dddb7) from lib/geoblacklight/engine.rb to avoid an error upon application restart.
+
