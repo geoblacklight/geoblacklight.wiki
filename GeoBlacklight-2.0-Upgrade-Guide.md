@@ -99,3 +99,28 @@ To fix a Leaflet FeatureLayer asset path issue, we decided to remove leaflet-rai
 
 For existing GBL installations, you will need to [remove the require leaflet-rails statement](https://github.com/geoblacklight/geoblacklight/commit/c65dab54a8b59f7a4a4c7c964fb2f21fd32657bb#diff-75f2c11ee17f1317e0fe69daff3dddb7) from lib/geoblacklight/engine.rb to avoid an error upon application restart.
 
+## Added Spatial Search BBox overlapRatio Relevancy Option
+
+A new Settings constant was added to provide optional support for [Solr's BBoxField overlapRatio](https://lucene.apache.org/solr/guide/7_6/spatial-search.html#bboxfield) relevancy boosting within spatial searches.
+
+For existing GBL installations, you will need to [add the Settings.OVERLAP_RATIO_BOOST](https://github.com/geoblacklight/geoblacklight/blob/master/lib/generators/geoblacklight/templates/settings.yml#L16-L17) setting to your settings.yml file.
+
+```yml
+    # The bf boost value for overlap ratio
+    OVERLAP_RATIO_BOOST: '2'
+```
+
+If this option has a value, the boost will be [appended to the spatial search](https://github.com/geoblacklight/geoblacklight/blob/master/app/models/concerns/geoblacklight/spatial_search_behavior.rb#L22-L26) like so:
+
+```ruby
+    if Settings.OVERLAP_RATIO_BOOST
+      solr_params[:overlap] =
+        "{!field uf=* defType=lucene f=solr_bboxtype score=overlapRatio}Intersects(#{envelope_bounds})"
+      solr_params[:bf] = "$overlap^#{Settings.OVERLAP_RATIO_BOOST}"
+    end
+```
+
+### Relevancy is Best Tuned Locally
+
+Everyone's idea of relevancy is different. The default boost value here ("2") might not be the best for your collection or user needs. Please adjust this relevancy boost as necessary to ensure best results for your GBL install.
+
