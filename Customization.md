@@ -6,5 +6,6 @@ Because GeoBlacklight was built using Ruby on Rails and Blacklight, many local c
 - [Using the schema](https://github.com/geoblacklight/geoblacklight/wiki/Schema)
 - [Adding Index Maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
 - [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
+- [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
 
 For more information about customizing Blacklight, see the [Blacklight Wiki](https://github.com/projectblacklight/blacklight/wiki).
