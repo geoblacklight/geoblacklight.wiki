@@ -1,3 +1,15 @@
+# GeoBlacklight 2.0
+
+GeoBlacklight 2.0 adds support for [Blacklight 7.0](https://github.com/projectblacklight/blacklight/releases/tag/v7.0.0), which itself includes several significant component upgrades:
+
+* [Bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
+* [Rails 5.2](https://guides.rubyonrails.org/5_2_release_notes.html) support
+* Webpacker support (see below)
+* JSON-API support
+* Solr 7.2+ support
+
+The Bootstrap 3 to Bootstrap 4 migration will require existing GeoBlacklight installations to update any local view or layout customizations they have created. See the [Blacklight guide on updating Bootstrap](https://github.com/projectblacklight/blacklight/wiki/Bootstrap-3-to-4-Migration-Guide) for additional assistance.
+
 # Blacklight 7 upgrades
 
 ## Update User Model
@@ -92,6 +104,8 @@ webpack: bin/webpack-dev-server
 This can then be executed using `bundle exec foreman start`.
 
 For deployments to testing, staging, or production environments, it is perhaps preferred to simply precompile the Webpack builds.  This can be achieved with the task `bundle exec rails webpacker:compile`
+
+# GeoBlacklight updates
 
 ## Dropped leaflet-rails; Vendorized a rails-savvy leaflet.js file
 
