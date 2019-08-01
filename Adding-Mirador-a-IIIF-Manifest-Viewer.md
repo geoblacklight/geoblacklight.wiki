@@ -1,6 +1,6 @@
-## Mirador 3
+## Mirador
 
-[Mirador](https://projectmirador.org/) is an open source IIIF image and IIIF manifest viewer. Core GeoBlacklight contributors (Jack!) have contributed significantly to Mirador and the new Mirador v3 release (in alpha currently).
+[Mirador](https://projectmirador.org/) is an open source IIIF image and IIIF manifest viewer. Core GeoBlacklight contributors (Jack!) have contributed significantly to Mirador and the new Mirador v3 release (currently in alpha).
 
 ## Install
 
@@ -11,10 +11,6 @@ yarn add mirador@^3.0.0-alpha.16
 ```
 
 Or you can edit your package.json file like so, and run: 
-
-```bash
-yarn install
-```
 
 ```json
   ...
@@ -35,6 +31,10 @@ yarn install
 
 ```
 
+```bash
+yarn install
+```
+
 ## Configure
 
 With Mirador installed, you need to add the javascript library to your application.
@@ -49,7 +49,7 @@ application.js
 
 ## Add a GeoBlacklight Viewer
 
-Within app/assets/javascripts/geoblacklight/viewers add a new iiif_manifest.js viewer:
+Within app/assets/javascripts/geoblacklight/viewers add a new iiif_manifest.js viewer, and specify your Mirador [configuration values](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js).
 
 ```javascript
 //= require geoblacklight/viewers/viewer
