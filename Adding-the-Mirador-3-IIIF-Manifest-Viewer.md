@@ -156,5 +156,5 @@ end
 
 ## Enjoy!
 
-Add a IIIF Manifest-based fixture to your fixtures and reload the application (rake geoblacklight:server).
+Add a [IIIF Manifest-based fixture to your spec fixtures](https://raw.githubusercontent.com/BTAA-Geospatial-Data-Project/geoportal/develop/spec/fixtures/solr_documents/b1g_iiif_manifest_book.json) and reload the application (rake geoblacklight:server).
 
