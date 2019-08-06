@@ -44,9 +44,7 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | Controlled Vocabulary			| no|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "http://purl.stanford.edu/vr593vj7147"|
-| Commentary |This field is required, but it is not displayed in the interface. It may
-be identical to the `layer_slug_s` field, or it may be related to or derived from the `layer_id_s`. This value is
-ideally a persistent identifier or permalink (such as a [PURL](https://en.wikipedia.org/wiki/Persistent_uniform_resource_locator) or [Handle](https://en.wikipedia.org/wiki/Handle_System)).|
+| Commentary |This field is required, but it is not displayed in the interface. It may be identical to the `layer_slug_s` field, or it may be related to or derived from the `layer_id_s`. This value is ideally a persistent identifier or permalink (such as a [PURL (https://en.wikipedia.org/wiki/Persistent_uniform_resource_locator) or [Handle](https://en.wikipedia.org/wiki/Handle_System)).|
 
 
 ### Rights
