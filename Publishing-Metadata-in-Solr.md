@@ -10,8 +10,7 @@ The appended suffix for each metadata element is used by Solr to determine what 
 | _s  |string   |single string of text   |dc_title_s   |
 | _sm  |string array   |multiple strings of text   | dc_subject_sm  |
 | _i  |integer   |digits   |solr_year_i   |
-| _dt  |date   |Date and time in a specified schema:
-yyyy-mm-ddT00:00:00   |layer_modified_dt   |
+| _dt  |date   |Date and time in a specified schema: yyyy-mm-ddT00:00:00   |layer_modified_dt   |
 |_b   |boolean   |Values can be "True" or "False"   |suppressed_b   |
 
 Altering suffixes can result in metadata schema incompatibilities across institutions. Many of the GeoBlacklight Metadata Schema elements are single strings. However, some institutions have opted to alter the schema and change certain elements to multiple values. Examples include Publisher and Language. Solr stores these as separate fields. The implication is that if GeoBlacklight is set up to display a facet for `dc_publisher_s`, it will not pick up values stored in `dc_publisher_sm` in the filter. Therefore, if you are gathering metadata from other institutions, inspect their metadata fields to determine if there will be inconsistencies in your Solr index.
