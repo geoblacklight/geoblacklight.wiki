@@ -12,6 +12,8 @@ The GeoBlacklight Schema is a metadata schema for GIS resource discovery, and fo
 The entire schema is organized around "layers" as the unit of description. Each layer corresponds to a single set of data that can be described, downloaded, and previewed (typically). For example, these data of [census boundaries](https://earthworks.stanford.edu/catalog/stanford-rf385pb1942) is considered a single layer in GeoBlacklight.
 
 
+
+
 > A layer is a specific unit of data that contains a set of geospatial features, a metadata description, and a feature catalog. For example, a census layer would have the geometries of census tracts and the demographic results within each tract. -- from [Hardy & Durante (2014)](http://journal.code4lib.org/articles/9710)
 
 ## Fields
@@ -78,4 +80,42 @@ Examples:
 * `stanford_rights_metadata_s`
 * `b1g_centroid_ss`
 * `nyu_addl_downloads_s`
+
+## Identifiers vs. Slugs vs. Layer_ID
+
+An **identifier** is a unique identifier for layer as a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). It should be globally unique across all institutions, assumed not to be end-user visible, and is usually of the form `http://institution/id`. Some examples of identifiers include:
+
+* `http://purl.stanford.edu/vr593vj7147`
+* `http://hdl.handle.net/2451/34708`
+* `urn:example.org:ad0e6ebc-824e-4450-a0d9-987f2232724f`
+
+A **slug** identifies a layer in, ideally, human-readable keywords. This value is visible to the user and used for Permalinks. The value should be alpha-numeric characters separated by dashes, and is typically of the form `institution-keyword1-keyword2`. It should also be globally unique across all institutions in *your* GeoBlacklight index. Some examples of slugs include:
+
+* `india-map`
+* `stanford-andhra-pradesh-village-boundaries`
+* `stanford-aa111bb2222` (valid, but not ideal as it's not human-readable)
+
+A **layer ID** (`layer_id_s`) identifies a layer in the WxS web services. This value is only used _when_ you have WxS services listed in your external references (`dct_references_s`). Some examples of values include:
+
+* `sde:SDE_DATA.CI_F7PROVINCES_1995`
+* `UCB:elev_100ft_polygon`
+* `aa111bb2222 `
+
+## External Services
+
+The field `dct_references_s` defines external services and references using the [CatInterOp](https://github.com/OSGeo/Cat-Interop) approach. The field value is a serialized JSON array of key/value pairs, with keys representing XML namespace URI's and values the URL, for example:
+
+```xml
+<field name="dct_references_s">
+  {
+    "http://schema.org/url":"http://purl.stanford.edu/bb509gh7292",
+    "http://schema.org/downloadUrl":"http://stacks.stanford.edu/file/druid:bb509gh7292/data.zip",
+    "http://www.loc.gov/mods/v3":"http://purl.stanford.edu/bb509gh7292.mods",
+    "http://www.isotc211.org/schemas/2005/gmd/":"http://opengeometadata.stanford.edu/metadata/edu.stanford.purl/druid:bb509gh7292/iso19139.xml",
+    "http://www.w3.org/1999/xhtml":"http://opengeometadata.stanford.edu/metadata/edu.stanford.purl/druid:bb509gh7292/default.html",
+    "http://www.opengis.net/def/serviceType/ogc/wfs":"https://geowebservices-restricted.stanford.edu/geoserver/wfs",
+    "http://www.opengis.net/def/serviceType/ogc/wms":"https://geowebservices-restricted.stanford.edu/geoserver/wms"
+  }
+</field>
+```
 
