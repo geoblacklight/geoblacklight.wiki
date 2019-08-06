@@ -1,19 +1,37 @@
 ![GeoBlacklight Logo](http://geoblacklight.org/images/geoblacklight-logo.png)
 
-1. [**Home**](Home)
-1. [**Installation**](Installation)
+## Basics
+* [About](About)
+* [Installation](Installation)
     - [Upgrading to 1.0](GeoBlacklight-1.0-Upgrade-Guide)
     - [Upgrading to 2.0](GeoBlacklight-2.0-Upgrade-Guide)
-1. [**Customization**](Customization)
-    - [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
-    - [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
-    - [Using the data relations widget](https://github.com/geoblacklight/geoblacklight/wiki/Using-data-relations-widget)
-    - [Using the schema](https://github.com/geoblacklight/geoblacklight/wiki/Schema)
-    - [Adding index maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
-    - [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
-    - [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
-    - [Adding Mirador a IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-a-IIIF-Manifest-Viewer)
-1. [**Support**](Support)
-    - [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
-1. [**Contributing**](Contributing)
-1. [**Development**](Development)
+* [Contributing](Contributing)
+* [Development](Development)
+
+## Customization
+* [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
+* [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
+* [Using the data relations widget](https://github.com/geoblacklight/geoblacklight/wiki/Using-data-relations-widget)
+* [Adding index maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
+* [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
+* [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
+* [Adding Mirador a IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-a-IIIF-Manifest-Viewer)
+* [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
+
+##  Metadata
+
+#### Metadata Application Profile
+* [What is GeoBlacklight Metadata?](GeoBlacklight-Metadata)
+* [GeoBlacklight Metadata Elements](GeoBlacklight-1.0-Metadata-Elements)
+* [JSON Schema](JSON-schema)
+* [Format values](Format-values)
+* [Geometry Type values](Geometry-type-values)
+* [Type Values](Type-values)
+* [Subjects](Subjects)
+* [External References](External-references)
+#### Metadata Workflows
+* [Writing metadata](Writing-metadata)
+* [Transforming metadata]
+* [Publishing metadata in Solr](Publishing-metadata-in-Solr)
+* Workflow examples
+* Metadata Tools and Resources
