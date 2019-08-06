@@ -119,3 +119,7 @@ The field `dct_references_s` defines external services and references using the 
 </field>
 ```
 
+## Validating Metadata
+
+The [current version](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md) of the schema is available as a [JSON-Schema file](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.json). This file format provides support for data validation via a [variety of tools](http://json-schema.org). [GeoCombine](https://github.com/OpenGeoMetadata/GeoCombine) also has a [`.valid?` method](http://www.rubydoc.info/gems/geo_combine/0.1.0/GeoCombine/Geoblacklight#valid%3F-instance_method) that makes using these tools simple.
+
