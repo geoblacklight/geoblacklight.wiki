@@ -15,7 +15,7 @@
 * [Adding index maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
 * [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
 * [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
-* [Adding Mirador a IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-a-IIIF-Manifest-Viewer)
+* [Adding Mirador IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-IIIF-Manifest-Viewer)
 * [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
 
 ##  Metadata
