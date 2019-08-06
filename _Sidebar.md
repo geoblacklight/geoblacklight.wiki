@@ -24,10 +24,6 @@
 * [What is GeoBlacklight Metadata?](GeoBlacklight-Metadata)
 * [GeoBlacklight Metadata Elements](GeoBlacklight-1.0-Metadata-Elements)
 * [JSON Schema](JSON-schema)
-* [Format values](Format-values)
-* [Geometry Type values](Geometry-type-values)
-* [Type values](Type-values)
-* [Subject values](Subjects)
 * [External References](External-references)
 #### Metadata Workflows
 * [Writing metadata](Writing-metadata)
