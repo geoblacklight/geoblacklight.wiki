@@ -22,7 +22,7 @@ Researchers and data providers ideally create standards metadata for their datas
 A large amount of publicly available geospatial data does not have ISO or FGDC. However, it often features some kind of discovery metadata schema that is sufficient for creating GeoBlacklight schema records. For example, resources from public data portals, such as Socrata or ArcGIS Hub, will have metadata available in the [DCAT schema](https://www.w3.org/TR/vocab-dcat/). The metadata catalog for these portals can be accessed by appending “/data.json” to the end of the portal’s base URL. Other data portals may use a custom metadata schema, but most have APIs that can be programmatically parsed to obtain metadata for each record.
  
 ### Scanned Maps
-Scanned maps from library catalogs should have MARC catalog records, and Library IT should be able to supply the repository with metadata in the .MRC or MARC XML file format. 
+Scanned maps from library catalogs should have MARC catalog records, and they should be able to supply the repository with metadata in the .MRC or MARC XML file format. 
 
 
 ***
