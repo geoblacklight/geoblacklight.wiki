@@ -30,4 +30,4 @@
 1. [Transforming metadata](Transforming-metadata)
 1. [Publishing metadata in Solr](Publishing-metadata-in-Solr)
 * [Workflow examples](Workflow-examples)
-* Metadata Tools and Resources
+* [Metadata Tools and Resources](Metadata-tools-and-resources)
