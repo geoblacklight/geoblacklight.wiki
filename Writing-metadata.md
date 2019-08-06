@@ -1,4 +1,4 @@
-## Step 2: Author or collect original metadata for each layer
+## Step 1: Author or collect original metadata for each layer
 
 Depending upon the type of resource and a repository’s chosen workflows, the format of the original metadata may be in different standards or schemas.
 
