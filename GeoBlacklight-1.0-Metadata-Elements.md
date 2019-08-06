@@ -1,4 +1,3 @@
-## GeoBlacklight 1.0 Metadata Elements
 This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 ## Brief
 
