@@ -26,8 +26,8 @@
 * [JSON Schema](JSON-schema)
 * [External References](External-references)
 #### Metadata Workflows
-* [Writing metadata](Writing-metadata)
-* [Transforming metadata](Transforming-metadata)
-* [Publishing metadata in Solr](Publishing-metadata-in-Solr)
+1. [Writing metadata](Writing-metadata)
+1. [Transforming metadata](Transforming-metadata)
+1. [Publishing metadata in Solr](Publishing-metadata-in-Solr)
 * Workflow examples
 * Metadata Tools and Resources
