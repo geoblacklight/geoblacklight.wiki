@@ -58,10 +58,7 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | Controlled Vocabulary			| "Public" or "Restricted"|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "Public"|
-| Commentary | This field can be set to "Public", which allows users to view and
-download an item, or "Restricted", which requires a user to log in to an
-authentication service. If there are additional licenses or rights
-associated with a resource, administrators will have to create a custom field in the local Solr schema.|
+| Commentary |This field can be set to "Public", which allows users to view and download an item, or "Restricted", which requires a user to log in to an authentication service. If there are additional licenses or rights associated with a resource, administrators will have to create a custom field in the local Solr schema.|
 
 ### Title
 | Label							| Title|
@@ -74,12 +71,7 @@ associated with a resource, administrators will have to create a custom field in
 | Controlled Vocabulary			| no|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "Roads: Minneapolis, Minnesota, 2010"|
-| Commentary | The title is the most prominent metadata field that users see when
-browsing or scanning search results. Since many datasets are created
-with ambiguous or non-unique titles, it may be worth the effort to
-improve or enhance them. The ideal sequence of a title is something akin
-to Topic of Layer: Place, Year. Putting the year at the end of a title
-produces better search results, since titles are left-anchored.|
+| Commentary |The title is the most prominent metadata field that users see when browsing or scanning search results. Since many datasets are created with ambiguous or non-unique titles, it may be worth the effort to improve or enhance them. The ideal sequence of a title is something akin to Topic of Layer: Place, Year. Putting the year at the end of a title produces better search results, since titles are left-anchored.|
 
 ### Provenance
 | Label							| Provenance|
@@ -92,11 +84,7 @@ produces better search results, since titles are left-anchored.|
 | Controlled Vocabulary			| This repository contains the insitutions that have shared icons: https://github.com/geoblacklight/geoblacklight-icons|
 | Element Set					| DCMI Metadata Terms|
 | Example						| "Stanford"|
-| Commentary | This field indicates the institution that contributed the resource. The
-current community of practice is for this field to hold the name of the
-university or institution that has created the GeoBlacklight metadata
-record and/or hosts the dataset. Projects are encouraged to submit their
-institutional icon to the GeoBlacklight Icons repository to display with the resource.|
+| Commentary |This field indicates the institution that contributed the resource. The current community of practice is for this field to hold the name of the university or institution that has created the GeoBlacklight metadata record and/or hosts the dataset. Projects are encouraged to submit their institutional icon to the GeoBlacklight Icons repository to display with the resource.|
 
 ### Schema Version
 | Label							| Schema Version|
@@ -122,9 +110,7 @@ institutional icon to the GeoBlacklight Icons repository to display with the res
 | Controlled Vocabulary			| no|
 | Element Set					| GeoBlacklight|
 | Example						| "stanford-andhra-pradesh-village-boundaries"|
-| Commentary | The slug makes up the URL for the resource in GeoBlacklight. If having a
-readable slug is desired, it is common to use the form,
-institution-keyword1-keyword2 (words or characters are separated by hyphens).|
+| Commentary |The slug makes up the URL for the resource in GeoBlacklight. If having a readable slug is desired, it is common to use the form, institution-keyword1-keyword2 (words or characters are separated by hyphens).|
 
 ### Bounding Box
 | Label 						| Bounding Box|
@@ -137,9 +123,7 @@ institution-keyword1-keyword2 (words or characters are separated by hyphens).|
 | Controlled Vocabulary			| no|
 | Element Set					| GeoBlacklight|
 | Example						| "ENVELOPE(76.76, 84.76, 19.91, 12.62)"|
-| Commentary | The rectangular bounding box is to aid searching with the map interface.
-Although accuracy is encouraged, it may not always be necessary to to
-have precise bounding coordinates. The field functions to facilitate discovery more than to indicate exact extents.|
+| Commentary |The rectangular bounding box is to aid searching with the map interface. Although accuracy is encouraged, it may not always be necessary to to have precise bounding coordinates. The field functions to facilitate discovery more than to indicate exact extents.|
 
 ### Solr Year
 | Label 						| Solr Year|
@@ -152,8 +136,7 @@ have precise bounding coordinates. The field functions to facilitate discovery m
 | Controlled Vocabulary			| no|
 | Element Set					| GeoBlacklight|
 | Example						| "1982"|
-| Commentary | This field is a four digit integer that must be inferred by the temporal
-coverage or date issued of the resource. If a single record spans multiple years, choose the earliest year for the `solr_year_i` field.|
+| Commentary |This field is a four digit integer that must be inferred by the temporal coverage or date issued of the resource. If a single record spans multiple years, choose the earliest year for the `solr_year_i` field.|
 
 ### Creator
 | Label							| Creator|
@@ -166,9 +149,7 @@ coverage or date issued of the resource. If a single record spans multiple years
 | Controlled Vocabulary			| The suggested controlled vocabulary is the [Library of Congress Name Authority File](http://id.loc.gov/authorities/names.html).|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "George Washington", "Thomas Jefferson"|
-| Commentary | The `dc_creator_sm` field is best reserved for instances in which an
-individual person has collected, produced, or generated analyses of
-data (as opposed to an agency releasing a data product or resource). See also the comments on `dc_publisher_sm`.|
+| Commentary |The `dc_creator_sm` field is best reserved for instances in which an individual person has collected, produced, or generated analyses of data (as opposed to an agency releasing a data product or resource). See also the comments on `dc_publisher_sm`.|
 
 ### Description
 | Label| Description|
@@ -181,11 +162,7 @@ data (as opposed to an agency releasing a data product or resource). See also th
 | Controlled Vocabulary			| no|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "This polygon shapefile represents boundaries of election districts in New York City. It was harvested from the NYC Open Data Portal."|
-| Commentary | The `dc_description_s` field is the second most prominent value that users see when search or browsing for items. Although not required, it is strongly
-recommended. If the description is minimal or lacking, it can be
-improved by concatenating available metadata fields, such as title,
-date, format, and place. This is a plain text field, so html code is not
-supported here unless the application is customized. It is recommended to assume that discovery happens in multiple contexts (i.e., GeoBlacklight metadata may be integrated into other discovery environments), so descriptions should use complete sentences that signpost what the data object is, even though that is evident within GeoBlacklight itself.|
+| Commentary |The `dc_description_s` field is the second most prominent value that users see when search or browsing for items. Although not required, it is strongly recommended. If the description is minimal or lacking, it can be improved by concatenating available metadata fields, such as title, date, format, and place. This is a plain text field, so html code is not supported here unless the application is customized. It is recommended to assume that discovery happens in multiple contexts (i.e., GeoBlacklight metadata may be integrated into other discovery environments), so descriptions should use complete sentences that signpost what the data object is, even though that is evident within GeoBlacklight itself.|
 
 ### Format
 | Label							| Format|
@@ -198,10 +175,7 @@ supported here unless the application is customized. It is recommended to assume
 | Controlled Vocabulary			| [Format Controlled Vocabulary](Format-values)|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "Shapefile"|
-| Commentary | A long list of formats is available here. The most important thing to remember about A long list of formats is available [here.](Format-values)
-The most important thing to remember about the `dc_format_s` field is that it is
-required for Download functionality. Whatever value is in the `dc_format_s`
-field will show up as text in the Download widget, unless the application has local customizations.|
+| Commentary | A long list of formats is available here. The most important thing to remember about A long list of formats is available [here.](Format-values) The most important thing to remember about the `dc_format_s` field is that it is required for Download functionality. Whatever value is in the `dc_format_s` field will show up as text in the Download widget, unless the application has local customizations.|
 
 ### Language
 | Label							| Language|
@@ -227,11 +201,7 @@ field will show up as text in the Download widget, unless the application has lo
 | Controlled Vocabulary			| The suggested controlled vocabulary is the [Library of Congress Name Authority File](http://id.loc.gov/authorities/names.html).|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "ML InfoMap (Firm)"|
-| Commentary | TThe distinction between `dc_publisher_s` and `dc_creator_sm` for data
-is often vague. Publishers should be the administrative body or
-organization that made the original resource available, regardless of
-who compiled or produced the data.
-|
+| Commentary |The distinction between `dc_publisher_s` and `dc_creator_sm` for data is often vague. Publishers should be the administrative body or organization that made the original resource available, regardless of who compiled or produced the data.|
 
 ### Source
 | Label							| Source|
@@ -244,12 +214,7 @@ who compiled or produced the data.
 | Controlled Vocabulary			| no|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "stanford-vr593vj7147"|
-| Commentary | The `dc_source_sm` field exists to indicate parent-child relationships between
-records. Common uses include: individual sheets within a map series that
-can point to a Shapefile that serves as an index map, individual
-Shapefile layers that have been derived from a Geodatabase that can
-point to the record for the GeoDatabase, or collection-level and related
-individual layer records. [See Using the Data Relations Widget](Using-data-relations-widget) for more information.|
+| Commentary |The `dc_source_sm` field exists to indicate parent-child relationships between records. Common uses include: individual sheets within a map series that can point to a Shapefile that serves as an index map, individual Shapefile layers that have been derived from a Geodatabase that can point to the record for the GeoDatabase, or collection-level and related individual layer records. [See Using the Data Relations Widget](Using-data-relations-widget) for more information.|
 
 
 ### Subject
@@ -263,20 +228,7 @@ individual layer records. [See Using the Data Relations Widget](Using-data-relat
 | Controlled Vocabulary			| Recommended thesauri are [ISO Topic Categories](https://www2.usgs.gov/science/about/thesaurus-full.php?thcode=15) and Library of Congress Subject Headings.|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "Census", "Human settlements"|
-| Commentary | This field is indexed as a facet by default for GeoBlacklight
-applications, and it can become unwieldy when aggregating metadata
-records from multiple sources. Controlled vocabularies for GIS data have
-typically been expressed as ISO Topic Categories and localized thesauri,
-while scanned maps are typically described with Library of Congress
-Subject Headings. Even within these vocabularies, localized spellings
-and abbreviations will result in considerable variations between
-institutions. Institutions are encouraged to observe what terms are
-commonly in use and, at the very least, strive for internal consistency
-with controlled vocabularies and spellings. This facilitates easier
-metadata sharing across projects, such as the repositories in
-[OpenGeoMetadata](https://github.com/OpenGeoMetadata). Some institutions
-choose to create custom keyword fields to hold local, unnormalized
-values. It is recommended not to use Library of Congress Subject Headings to indicate the geography or spatial coverage of a dataset; instead, use the `dct_spatial_sm` field for this.|
+| Commentary |This field is indexed as a facet by default for GeoBlacklight applications, and it can become unwieldy when aggregating metadata records from multiple sources. Controlled vocabularies for GIS data have typically been expressed as ISO Topic Categories and localized thesauri, while scanned maps are typically described with Library of Congress Subject Headings. Even within these vocabularies, localized spellings and abbreviations will result in considerable variations between institutions. Institutions are encouraged to observe what terms are commonly in use and, at the very least, strive for internal consistency with controlled vocabularies and spellings. This facilitates easier metadata sharing across projects, such as the repositories in [OpenGeoMetadata](https://github.com/OpenGeoMetadata). Some institutions choose to create custom keyword fields to hold local, unnormalized values. It is recommended not to use Library of Congress Subject Headings to indicate the geography or spatial coverage of a dataset; instead, use the `dct_spatial_sm` field for this.|
 
 ### Type
 | Label							| Type|
@@ -289,9 +241,7 @@ values. It is recommended not to use Library of Congress Subject Headings to ind
 | Controlled Vocabulary			| [Type Controlled Vocabulary](Type-values)|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "Dataset"|
-| Commentary | The `dc_type_s` field is optional, but it can be useful for categorizing
-between datasets, scanned maps, and collections. The GeoBlacklight schema
-observes the Dublin Core controlled vocabulary for [Type](Type-values)|
+| Commentary | The `dc_type_s` field is optional, but it can be useful for categorizing between datasets, scanned maps, and collections. The GeoBlacklight schema observes the Dublin Core controlled vocabulary for [Type](Type-values)|
 
 
 ### Is Part Of
@@ -305,13 +255,7 @@ observes the Dublin Core controlled vocabulary for [Type](Type-values)|
 | Controlled Vocabulary			| no|
 | Element Set					| [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/)|
 | Example						| "Village Maps of India"|
-| Commentary | The `dct_isPartOf_sm` field is most often used as a way to group
-collections arbitrarily. Such groupings often have meaning within local
-institutions and can be shorthand for keeping like items
-together. For example, the value could mark all of the items in a single
-data submission, all of the items that pertain to a class that is
-working with GIS data, or all of the items harvested from a specific
-Open Data portal.|
+| Commentary | The `dct_isPartOf_sm` field is most often used as a way to group collections arbitrarily. Such groupings often have meaning within local institutions and can be shorthand for keeping like items together. For example, the value could mark all of the items in a single data submission, all of the items that pertain to a class that is working with GIS data, or all of the items harvested from a specific Open Data portal.|
 
 ### Date Issued
 | Label							| Date Issued|
@@ -324,10 +268,7 @@ Open Data portal.|
 | Controlled Vocabulary			| no|
 | Element Set					| [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/)|
 | Example						| "2015-01-01"|
-| Commentary | Although the `dct_issued_s` field is optional, it is often useful when
-a clear Temporal Coverage value is not present. For example, one may
-want to preserve a dataset with an uncertain lineage, but there is an
-indicator on a data portal on the date of last update.|
+| Commentary | Although the `dct_issued_s` field is optional, it is often useful when a clear Temporal Coverage value is not present. For example, one may want to preserve a dataset with an uncertain lineage, but there is an indicator on a data portal on the date of last update.|
 
 ### References
 | Label							| References|
@@ -340,8 +281,7 @@ indicator on a data portal on the date of last update.|
 | Controlled Vocabulary			| [References URIs](External-references)|
 | Element Set					| DCMI Metadata Terms|
 | Example						| "dct_references_s": "{\"http://schema.org/url\":\"http://purl.stanford.edu/bm662dm5913\",\"http://schema.org/downloadUrl\":\"http://stacks.stanford.edu/file/druid:bm662dm5913/data.zip\"}"|
-| Commentary | All of the external links for the resource are added to the `dct_references_s`
-field as a serialized JSON array of key/value pairs. For example:
+| Commentary | All of the external links for the resource are added to the `dct_references_s` field as a serialized JSON array of key/value pairs. For example:
 
 ```
 <field name="dct_references_s">
@@ -385,8 +325,7 @@ See the [References controlled vocabulary](External-references) for the URIs of 
 | Controlled Vocabulary			| no|
 | Element Set					| DCMI Metadata Terms|
 | Example						| "2007-2009"|
-| Commentary | The `dct_temporal_sm` field is multi-valued, so multiple strings can be used to indicate the time period the resource depicts, when the
-data was collected, and/or when the resources was created. Examples include: “1910?”, “1800-1805”, “before 2000”. If a single dataset spans multiple years, one can add each intervening year as a discrete value (e.g., 2007,2008,2009,2010). However, a common convention is to include only the first and last year (e.g., 2007,2010 for a dataset encompassing the span of time between 2007 and 2010).|
+| Commentary |The `dct_temporal_sm` field is multi-valued, so multiple strings can be used to indicate the time period the resource depicts, when the data was collected, and/or when the resources was created. Examples include: “1910?”, “1800-1805”, “before 2000”. If a single dataset spans multiple years, one can add each intervening year as a discrete value (e.g., 2007,2008,2009,2010). However, a common convention is to include only the first and last year (e.g., 2007,2010 for a dataset encompassing the span of time between 2007 and 2010).|
 
 ### Geometry Type
 | Label							| Geometry Type|
@@ -399,7 +338,7 @@ data was collected, and/or when the resources was created. Examples include: “
 | Controlled Vocabulary			| [Geometry Type Controlled Vocabulary](Geometry-type-values)|
 | Element Set					| GeoBlacklight|
 | Example						| "Polygon"|
-| Commentary | This field helps to differentiate between vector (Point, Line, Polygon), raster (Raster, Image), nonspatial formats (table), or a combination (Mixed). If processing metadata from a geospatial web server, this value may be programmatically determined. However, in many cases, it must be manually determined. The field is tied to icons for the resource, and provides the user with visual clues to the item. However, if the element is troublesome or unnecessary for a particular institution, it can be omitted. |
+| Commentary |This field helps to differentiate between vector (Point, Line, Polygon), raster (Raster, Image), nonspatial formats (table), or a combination (Mixed). If processing metadata from a geospatial web server, this value may be programmatically determined. However, in many cases, it must be manually determined. The field is tied to icons for the resource, and provides the user with visual clues to the item. However, if the element is troublesome or unnecessary for a particular institution, it can be omitted.|
 
 ### Layer ID
 | Label							| Layer ID|
@@ -412,7 +351,7 @@ data was collected, and/or when the resources was created. Examples include: “
 | Controlled Vocabulary			| no|
 | Element Set					| GeoBlacklight|
 | Example						| "druid:vr593vj7147"|
-| Commentary | The Layer ID is used to point to specific layers within a geospatial web service. This field is not used for ArcGIS Rest Services.|
+| Commentary |The Layer ID is used to point to specific layers within a geospatial web service. This field is not used for ArcGIS Rest Services.|
 
 ### Modified Date
 | Label							| Modified Date|
