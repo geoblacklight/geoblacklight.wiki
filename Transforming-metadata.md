@@ -4,11 +4,11 @@ After metadata for an item has been created, the next step is to convert or tran
 
 From the previous section on authoring metadata, a finished metadata file could look like the following example in ISO 19139 format:
 
-![ISO Metadata ](images/ISO_snippet)
+![ISO Metadata ](images/ISO_snippet.png)
 
 The process of transforming metadata from the above formats to the GeoBlacklight schema involves mapping or “crosswalking” fields from one format to another.
 
-![ISO to GBL Crosswalk](images/ISO-GBL)
+![ISO to GBL Crosswalk](images/ISO-GBL.jpg)
 
 
 Most institutions have their own unique set of tools and workflows to perform this transformation.  These workflows may differ depending on the type of item to be referenced.  In most cases, automation of this process is desired although technically, the JSON files could be created manually.
