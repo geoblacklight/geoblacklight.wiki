@@ -1,7 +1,7 @@
 ![GeoBlacklight Logo](http://geoblacklight.org/images/geoblacklight-logo.png)
 
 ## Basics
-* [About](About)
+* [Home](Home)
 * [Installation](Installation)
     - [Upgrading to 1.0](GeoBlacklight-1.0-Upgrade-Guide)
     - [Upgrading to 2.0](GeoBlacklight-2.0-Upgrade-Guide)
