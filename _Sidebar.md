@@ -27,7 +27,7 @@
 * [External References](External-references)
 #### Metadata Workflows
 * [Writing metadata](Writing-metadata)
-* [Transforming metadata]
+* [Transforming metadata](Transforming-metadata)
 * [Publishing metadata in Solr](Publishing-metadata-in-Solr)
 * Workflow examples
 * Metadata Tools and Resources
