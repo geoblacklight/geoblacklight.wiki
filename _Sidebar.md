@@ -26,8 +26,8 @@
 * [JSON Schema](JSON-schema)
 * [Format values](Format-values)
 * [Geometry Type values](Geometry-type-values)
-* [Type Values](Type-values)
-* [Subjects](Subjects)
+* [Type values](Type-values)
+* [Subject values](Subjects)
 * [External References](External-references)
 #### Metadata Workflows
 * [Writing metadata](Writing-metadata)
