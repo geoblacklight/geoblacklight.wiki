@@ -29,5 +29,5 @@
 1. [Writing metadata](Writing-metadata)
 1. [Transforming metadata](Transforming-metadata)
 1. [Publishing metadata in Solr](Publishing-metadata-in-Solr)
-* Workflow examples
+* [Workflow examples](Workflow-examples)
 * Metadata Tools and Resources
