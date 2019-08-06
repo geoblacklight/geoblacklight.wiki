@@ -23,7 +23,7 @@
 #### Metadata Application Profile
 * [What is GeoBlacklight Metadata?](GeoBlacklight-Metadata)
 * [GeoBlacklight Metadata Elements](GeoBlacklight-1.0-Metadata-Elements)
-* [JSON Schema](JSON-schema)
+* [JSON Format](JSON-format)
 * [External References](External-references)
 #### Metadata Workflows
 1. [Writing metadata](Writing-metadata)
