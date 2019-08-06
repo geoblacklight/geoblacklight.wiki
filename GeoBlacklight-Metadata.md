@@ -72,7 +72,7 @@ These metadata are primarly used for faceting and to improve the user experience
 
 If an organization wishes to implement a custom metadata field for their GeoBlacklight instance, the naming schema should reference the organization and be developed as follows:
 
-`organization_element_name_solrfieldtype`
+"organization_element_name_solrfieldtype"
 
 Examples:
 * `stanford_rights_metadata_s`
