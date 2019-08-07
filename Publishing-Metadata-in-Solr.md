@@ -1,4 +1,4 @@
-The final step is to add the GeoBlacklight JSONs to Solr. Solr is the backend application for GeoBlacklight where all of the metadata is stored and indexed.
+The final step of the metadata workflow is to add the GeoBlacklight JSONs to Solr. Solr is the backend application for GeoBlacklight where all of the metadata is stored and indexed.
 
 ## Unique Keys
 Solr uses a ‘Unique Key Field’ as the identifier for each document. The GeoBlacklight Metadata Schema was designed with ‘layer_slug_s’ as the Unique Key Field. This is why choosing a methodology that creates unique slugs for each item is necessary.
