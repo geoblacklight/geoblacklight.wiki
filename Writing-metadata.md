@@ -2,13 +2,13 @@
 
 Depending upon the type of resource and a repository’s chosen workflows, the format of the original metadata may be in different standards or schemas.
 
-### Scenario 1: Geospatial resources without metadata or with very minimal metadata
+### For geospatial resources without metadata or with very minimal metadata:
 #### Option A: Create geospatial standards metadata
-Many repositories begin the workflow by creating metadata for their resources with a geospatial metadata standard. In the United States, this standard is likely either the [Federal Geographic Data Committee’s Content Standard for Digital Geospatial Metadata (FGDC)](https://www.fgdc.gov/metadata/csdgm-standard) or the [International Organization for Standardization 191xx series (ISO)](https://www.fgdc.gov/metadata/iso-standards).
+Many repositories begin the workflow by creating metadata for their resources in a geospatial metadata standard. In the United States, this standard is likely either the [Federal Geographic Data Committee’s Content Standard for Digital Geospatial Metadata (FGDC)](https://www.fgdc.gov/metadata/csdgm-standard) or the [International Organization for Standardization 191xx series (ISO)](https://www.fgdc.gov/metadata/iso-standards).
 
 The most commonly used tool for creating geospatial standards metadata is Esri’s ArcCatalog or ArcGIS Pro (versions 2.2 and above). These applications create metadata in a proprietary format, called the ArcGIS 1.0 Metadata format, and use built-in XSLs to transform and export this format to FGDC or ISO as XML files.
 
-ArcCatalog and ArcGIS Pro are limited in their default capabilities for batch metadata processing. Visit the Metadata Tools and Resources page to view custom scripts and tools for additional metadata authoring techniques.
+ArcCatalog and ArcGIS Pro are limited in their default capabilities for batch metadata processing. Visit the [Metadata Tools and Resources](Metadata-tools-and-resources) page to view custom scripts and tools for additional metadata authoring techniques.
 
 #### Option B: Create GeoBlacklight metadata directly
 Other repositories skip Option A and use a spreadsheet or Dublin Core based metadata editor to create only the values needed for the GeoBlacklight metadata schema. Although users benefit from the more complete information that can be added to an FGDC or ISO document, these standards are not needed to run GeoBlacklight.
@@ -16,8 +16,7 @@ Other repositories skip Option A and use a spreadsheet or Dublin Core based meta
 
 ***
 
-### Scenario 2: Obtain existing metadata files
-In many cases, repositories will be adding resources that already have metadata. 
+### For resources with existing metadata files:
 #### Geospatial data 
 Researchers and data providers ideally create standards metadata for their datasets, and repositories may only need to validate or augment the metadata.
 
