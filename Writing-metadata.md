@@ -1,6 +1,4 @@
-## Step 1: Author or collect original metadata for each layer
-
-Depending upon the type of resource and a repository’s chosen workflows, the format of the original metadata may be in different standards or schemas.
+Step 1 of the metadata workflow is to author or collect original metadata for each layer. ****Depending upon the type of resource and a repository’s chosen workflows, the format of the original metadata may be in different standards or schemas.
 
 ### For geospatial resources without metadata or with very minimal metadata:
 #### Option A: Create geospatial standards metadata
