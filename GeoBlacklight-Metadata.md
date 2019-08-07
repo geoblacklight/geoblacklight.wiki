@@ -123,3 +123,21 @@ The field `dct_references_s` defines external services and references using the 
 
 The current version of the schema is available as a [JSON-Schema file](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.json). This file format provides support for data validation via a [variety of tools](http://json-schema.org). [GeoCombine](https://github.com/OpenGeoMetadata/GeoCombine) also has a [`.valid?` method](http://www.rubydoc.info/gems/geo_combine/0.1.0/GeoCombine/Geoblacklight#valid%3F-instance_method) that makes using these tools simple.
 
+## Viewing Metadata
+
+The metadata that appears on an item's show page is set by a file called 'catalog_controller.rb'. This file is located in the application at “app/controllers/catalog_controller.rb”. [This section of the GeoBlacklight Tutorial](https://geoblacklight.org/tutorial/2015/02/09/customize-your-application.html#customize-metadata-shown) provides more information on customizing the show page.
+
+There are other methods for viewing the metadata for an item by appending terms to the end of an item's show page URL. An item's show page URL looks like this: https://earthworks.stanford.edu/catalog/stanford-nm444xh3958. See the this section of the upgrade guide to GeoBlacklight version 2.0 to enable all of these features.
+
+For GeoBlacklight 2.0, the following methods involve adding an extension to the URL:
+
+#### .xml
+produces a Dublin Core XML document that can be harvested by the [OAI protocol](https://www.openarchives.org/OAI/openarchivesprotocol.html).
+#### .json
+* GeoBlacklight until version 1.9: produces a full metadata file for the item as a flat JSON document 
+* GeoBlacklight 2.0+: produces a nested JSON document of the metadata that appears on the item page. This document can be harvested by the [JSON:API](https://jsonapi.org/) protocol.
+#### /raw
+* GeoBlacklight until version 1.9: not available 
+* GeoBlacklight 2.0+: displays the full metadata file for the item as a flat JSON document.
+
+
