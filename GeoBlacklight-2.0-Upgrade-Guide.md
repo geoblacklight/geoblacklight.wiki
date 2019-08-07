@@ -39,7 +39,7 @@ end
 ```
 
 ## Update CatalogController
-Release 2.0 provides the ability to request JSON representations of Solr Documents by using the  path `/catalog/:id/raw` In other words, append `/raw` to the end of a catalog URL stem. Note that this is different from previous versions of GeoBlacklight and is a result of Blacklight 7 incorporating a [JSON:API compliant](https://jsonapi.org) specification. Appending `.json` to the end of a catalog URL stem will now return a JSON:API compliant record, which is nested and not Solr compatible. For more information, see the metadata documentation on this wiki.
+Release 2.0 provides the ability to request JSON representations of Solr Documents by using the  path `/catalog/:id/raw` In other words, append `/raw` to the end of a catalog URL stem. Note that this is different from previous versions of GeoBlacklight and is a result of Blacklight 7 incorporating a [JSON:API compliant](https://jsonapi.org) specification. Appending `.json` to the end of a catalog URL stem will now return a JSON:API compliant record, which is nested and not Solr compatible. For more information, see the [metadata documentation on this wiki](https://github.com/geoblacklight/geoblacklight/wiki/GeoBlacklight-Metadata#viewing-metadata).
 
 The JSON record return is enabled within the `CatalogController` by setting `config.raw_endpoint.enabled` to `true`:
 ```ruby
