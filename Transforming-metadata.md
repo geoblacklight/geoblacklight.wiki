@@ -1,6 +1,4 @@
-## Step 2: Transform whatever existing metadata you have into individual GeoBlacklight schema JSONs
-
-After metadata for an item has been created, the next step is to convert or transfer information from some or all of the fields to the GeoBlacklight schema.  The result of this process is one or more JSON files that will be parsed and indexed by Solr.  These JSON files will serve as the content to be shown in the GeoBlacklight application.
+Step 2 of the metadata workflow is to convert or transfer information from some or all of the fields to the GeoBlacklight schema.  The result of this process is one or more JSON files that will be parsed and indexed by Solr.  These JSON files will serve as the content to be shown in the GeoBlacklight application.
 
 From the previous section on authoring metadata, a finished metadata file could look like the following example in ISO 19139 format:
 
