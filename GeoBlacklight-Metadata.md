@@ -127,16 +127,16 @@ The current version of the schema is available as a [JSON-Schema file](https://g
 
 The metadata that appears on an item's show page is set by a file called 'catalog_controller.rb'. This file is located in the application at “app/controllers/catalog_controller.rb”. [This section of the GeoBlacklight Tutorial](https://geoblacklight.org/tutorial/2015/02/09/customize-your-application.html#customize-metadata-shown) provides more information on customizing the show page.
 
-There are other methods for viewing the metadata for an item by appending terms to the end of an item's show page URL. An item's show page URL looks like this: https://earthworks.stanford.edu/catalog/stanford-nm444xh3958. See the this section of the upgrade guide to GeoBlacklight version 2.0 to enable all of these features.
+Other metadata views can be found by appending terms to the end of an item's show page URL. Note that there are some differences in these features between GeoBlacklight 2.0 and earlier versions. See this [this section of the upgrade guide to GeoBlacklight version 2.0](https://github.com/geoblacklight/geoblacklight/wiki/GeoBlacklight-2.0-Upgrade-Guide#update-catalogcontroller) to enable all of these features. The following methods involve adding an extension to the show page URL:
 
-For GeoBlacklight 2.0, the following methods involve adding an extension to the URL:
+### .xml
+produces a Dublin Core XML document in the [OAI_DC schema](https://www.openarchives.org/OAI/2.0/oai_dc.xsd). The fields for this document can be adjusted in the 'solr_document.rb', which is found here: "app/models/solr_document.rb". Example: https://geo.btaa.org/catalog/145055E1-87EF-4D13-B138-4DC3907F3677.xml
 
-#### .xml
-produces a Dublin Core XML document that can be harvested by the [OAI protocol](https://www.openarchives.org/OAI/openarchivesprotocol.html).
-#### .json
+### .json
 * GeoBlacklight until version 1.9: produces a full metadata file for the item as a flat JSON document 
 * GeoBlacklight 2.0+: produces a nested JSON document of the metadata that appears on the item page. This document can be harvested by the [JSON:API](https://jsonapi.org/) protocol.
-#### /raw
+
+### /raw
 * GeoBlacklight until version 1.9: not available 
 * GeoBlacklight 2.0+: displays the full metadata file for the item as a flat JSON document.
 
