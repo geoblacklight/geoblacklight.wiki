@@ -13,7 +13,7 @@ These scripts can be downloaded and used locally for creating, transforming, and
 * Originator: Stanford
 
 #### [JSON Schema](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.json)
-*Overview: A JSON file for validating the structural form of the GBL metadata
+* Overview: A JSON file for validating the structural form of the GBL metadata
 
 ### Integrated applications
 These tools were built as part of automated workflows for specific repositories
