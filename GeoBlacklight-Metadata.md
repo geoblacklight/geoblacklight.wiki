@@ -1,10 +1,9 @@
 The GeoBlacklight Schema is a metadata schema for GIS resource discovery, and focuses solely on discovery use cases. Text search, faceted search and refinement, and spatial search and relevancy are among the primary features that the schema enables.
 
 ## Features
-* a set of elements used by the GeoBlacklight application
-* based on Dublin Core, with custom elements added for spatial values
-* designed to help users find items
-* not designed for complete technical documentation, such as a GIS processing history.
+* based on [Dublin Core](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/), with custom elements added for spatial values
+* designed for discovery - to help users _find_ items
+* not designed for complete technical documentation, such as a GIS dataset's processing history
 * includes elements for external links, such as downloads, web services, or supplemental metadata
 * records are formatted as JSON files
 
