@@ -276,7 +276,7 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | Required						| no|
 | Type							| string|
 | Description					| This element is a hash of key/value pairs for different types of external links. It integrates external services and references using the CatInterOp approach|
-| Entry Guidelines				| See [External References](External-services)|
+| Entry Guidelines				| See [External References](External-references)|
 | Controlled Vocabulary			| [References URIs](External-references)|
 | Element Set					| DCMI Metadata Terms|
 | Example						| `"dct_references_s": "{\"http://schema.org/url\":\"http://purl.stanford.edu/bm662dm5913\",\"http://schema.org/downloadUrl\":\"http://stacks.stanford.edu/file/druid:bm662dm5913/data.zip\"}"`|
