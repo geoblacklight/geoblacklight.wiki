@@ -18,6 +18,7 @@
 * [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
 * [Adding Mirador IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-IIIF-Manifest-Viewer)
 * [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
+* [Adding or Editing SVG Icons](https://github.com/geoblacklight/geoblacklight/wiki/Adding-SVG-icons)
 
 ##  Metadata
 
