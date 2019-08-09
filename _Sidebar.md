@@ -2,11 +2,12 @@
 
 ## Basics
 * [Home](Home)
+* [Contributing to the project](Contributing)
 * [Installation](Installation)
-    - [Upgrading to 1.0](GeoBlacklight-1.0-Upgrade-Guide)
-    - [Upgrading to 2.0](GeoBlacklight-2.0-Upgrade-Guide)
-* [Contributing](Contributing)
-* [Development](Development)
+* [Upgrading to GeoBlacklight 2.0](GeoBlacklight-2.0-Upgrade-Guide)
+
+## Development
+* [Getting started](Development)
 
 ## Customization
 * [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
