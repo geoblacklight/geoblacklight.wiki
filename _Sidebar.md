@@ -2,11 +2,12 @@
 
 ## Basics
 * [Home](Home)
+* [Contributing to the project](Contributing)
 * [Installation](Installation)
-    - [Upgrading to 1.0](GeoBlacklight-1.0-Upgrade-Guide)
-    - [Upgrading to 2.0](GeoBlacklight-2.0-Upgrade-Guide)
-* [Contributing](Contributing)
-* [Development](Development)
+* [Upgrading to GeoBlacklight 2.0](GeoBlacklight-2.0-Upgrade-Guide)
+
+## Development
+* [Getting started](Development)
 
 ## Customization
 * [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
@@ -17,6 +18,7 @@
 * [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
 * [Adding Mirador IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-IIIF-Manifest-Viewer)
 * [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
+* [Adding or Editing SVG Icons](https://github.com/geoblacklight/geoblacklight/wiki/Adding-SVG-icons)
 
 ##  Metadata
 
