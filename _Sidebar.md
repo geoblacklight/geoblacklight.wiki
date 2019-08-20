@@ -20,7 +20,7 @@
 * [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
 * [Adding or Editing SVG Icons](https://github.com/geoblacklight/geoblacklight/wiki/Adding-SVG-icons)
 
-##  Metadata
+##  [Metadata](Metadata)
 
 #### Metadata Application Profile
 * [What is GeoBlacklight Metadata?](GeoBlacklight-Metadata)
