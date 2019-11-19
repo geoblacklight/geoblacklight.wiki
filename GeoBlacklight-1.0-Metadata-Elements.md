@@ -167,7 +167,7 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | Label							| Format|
 |:------------------------------|:---------------------------------------------------------|
 | uri							| `dc_format_s`|
-| Required						| no|
+| Required						| yes, if download link is included |
 | Type							| string|
 | Description					| This indicates the file format of the data. If a download link is included, this value shows up on the item page display in the download widget|
 | Entry Guidelines				| Choose from set values (see Format list)|
