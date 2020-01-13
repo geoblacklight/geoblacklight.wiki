@@ -32,5 +32,5 @@ These tools were built as part of automated workflows for specific repositories
 * An earlier version of the GeoBlacklight schema and the motivations behind its design is published in the Code4Lib Journal: "[A Metadata Schema for Geospatial Resource Discovery Use Cases](http://journal.code4lib.org/articles/9710)"
 * Stanford [Metadata Workflow](https://github.com/kimdurante/metadataWorkflow) - These guidelines outline operations for the creation and management of geospatial metadata in the Stanford Digital Repository (SDR) and the Stanford Spatial Data Infrastructure (SSDI).
 * NYU [code examples, workflow steps, and ideas for managing the Spatial Data Repository](https://github.com/NYULibraries/sdr-documentation)
-* Big Ten Academic Alliance Geospatial Data Project's [Metadata Handbook](https://docs.google.com/document/d/1Ax-eFIYBfJ7MDBKTh1QcGxzbF-3K6rTa0knZcitVbVs/edit?usp=sharing)
+* Big Ten Academic Alliance Geospatial Data Project's [Metadata Handbook](https://z.umn.edu/gbl-handbook)
 * [Consortial Geospatial Data Collection: Toward Standards and Processes for Shared GeoBlacklight Metadata](https://osf.io/preprints/lissa/kp5r6/) - article discussing strategies for authorship and management of interoperable GeoBlacklight metadata
