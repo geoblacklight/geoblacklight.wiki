@@ -1,4 +1,4 @@
-The metadata drives many functions and display in the GeoBlacklight application. The following table indicates which elements will cause errors if missing in the metadata and how it interacts with a default installation of GeoBlacklight:
+The metadata drives many functions and display in the GeoBlacklight application. The following table indicates which elements will cause errors if missing in the metadata and how each interacts with a default installation of GeoBlacklight:
 
 |Element name             |Required by official schema documentation|Not required, but strongly recommended|Application errors if missing value                     |tied to app behavior                                                           |
 |-------------------------|-----------------------------------------|--------------------------------------|--------------------------------------------------------|-------------------------------------------------------------------------------|
