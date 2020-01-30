@@ -1,7 +1,7 @@
 This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 ## Brief
 
-| Label 						| uri| Required?|
+| Label 						| uri| Required by Schema|
 |-------------------						|-----------------------|:----------:|
 | [Identifier](#identifier)					| `dc_identifier_s`| X|
 | [Rights](#rights)							| `dc_rights_s`| X|
