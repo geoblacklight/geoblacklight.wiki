@@ -1,8 +1,8 @@
 This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 ## Brief
 
-| Label 						| uri| Required by Schema|
-|-------------------						|-----------------------|:----------:|
+| Label 						| uri| Required|Recommended|
+|-------------------						|-----------------------|:----------:|------|
 | [Identifier](#identifier)					| `dc_identifier_s`| X|
 | [Rights](#rights)							| `dc_rights_s`| X|
 | [Title](#title)							| `dc_title_s`| X|
@@ -10,24 +10,24 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | [Schema Version](#schema-version)			| `geoblacklight_version`| X|
 | [Slug](#slug)								| `layer_slug_s`| X|
 | [Bounding Box](#bounding-box)				| `solr_geom`| X|
-| [Solr Year](#solr-year)					| `solr_year_i`||
-| [Creator](#creator)						| `dc_creator_sm`||
-| [Description](#description)				| `dc_description_s`||
-| [Format](#format)							| `dc_format_s`||
-| [Language](#language)						| `dc_language_sm`||
-| [Publisher](#publisher)					| `dc_publisher_sm`||
-| [Source](#source)							| `dc_source_sm`||
-| [Subject](#subject)						| `dc_subject_sm`||
-| [Type](#type)								| `dc_type_s`||
-| [Is Part Of](#is-part-of)					| `dct_isPartOf_sm`||
-| [Date Issued](#date-issued)				| `dct_issued_s`||
-| [References](#references)					| `dct_references_s`||
-| [Spatial Coverage](#spatial-coverage)		| `dct_spatial_sm`||
-| [Temporal Coverage](#temporal-coverage)	| `dct_temporal_sm`||
-| [Geometry Type](#geometry-type)			| `layer_geom_type_s`||
-| [Layer ID](#layer-id)						| `layer_id_s`||
-| [Modified Date](#modified-date)			| `layer_modified_dt`|||
-| [Suppressed](#suppressed)			| `suppressed_b`|||
+| [Solr Year](#solr-year)					| `solr_year_i`||X|
+| [Creator](#creator)						| `dc_creator_sm`||X|
+| [Description](#description)				| `dc_description_s`||X|
+| [Format](#format)							| `dc_format_s`||X|
+| [Language](#language)						| `dc_language_sm`|||
+| [Publisher](#publisher)					| `dc_publisher_sm`|||
+| [Source](#source)							| `dc_source_sm`|||
+| [Subject](#subject)						| `dc_subject_sm`||X|
+| [Type](#type)								| `dc_type_s`|||
+| [Is Part Of](#is-part-of)					| `dct_isPartOf_sm`|||
+| [Date Issued](#date-issued)				| `dct_issued_s`|||
+| [References](#references)					| `dct_references_s`||X|
+| [Spatial Coverage](#spatial-coverage)		| `dct_spatial_sm`||X|
+| [Temporal Coverage](#temporal-coverage)	| `dct_temporal_sm`|||
+| [Geometry Type](#geometry-type)			| `layer_geom_type_s`||X|
+| [Layer ID](#layer-id)						| `layer_id_s`|||
+| [Modified Date](#modified-date)			| `layer_modified_dt`||X|
+| [Suppressed](#suppressed)			| `suppressed_b`||||
 
 
 ## Details
