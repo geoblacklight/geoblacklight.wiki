@@ -1,6 +1,6 @@
 The metadata drives many functions and display in the GeoBlacklight application. The following table indicates which elements will cause errors if missing in the metadata and how each interacts with a default installation of GeoBlacklight:
 
-|Element name         |Application errors if missing value                                                 |tied to app behavior                                                           |
+|Element name         |Application errors if missing value                                                 |Application interaction                                                           |
 |---------------------|------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
 |dc_identifier_s      |                                                                                    |                                                                               |
 |dc_rights_s          |record will not display                                                             |displays padlock icon and controls layer access                                |
