@@ -2,14 +2,14 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 ## Brief
 
 | Label 						| uri| Required|Recommended|
-|-------------------						|-----------------------|:----------:|------|
-| [Identifier](#identifier)					| `dc_identifier_s`| X|
-| [Rights](#rights)							| `dc_rights_s`| X|
-| [Title](#title)							| `dc_title_s`| X|
-| [Provenance](#provenance)					| `dct_provenance_s`| X|
-| [Schema Version](#schema-version)			| `geoblacklight_version`| X|
-| [Slug](#slug)								| `layer_slug_s`| X|
-| [Bounding Box](#bounding-box)				| `solr_geom`| X|
+|-------------------						|-----------------------|:----------:|:------:|
+| [Identifier](#identifier)					| `dc_identifier_s`|X|
+| [Rights](#rights)							| `dc_rights_s`|X|
+| [Title](#title)							| `dc_title_s`|X|
+| [Provenance](#provenance)					| `dct_provenance_s`|X|
+| [Schema Version](#schema-version)			| `geoblacklight_version`|X|
+| [Slug](#slug)								| `layer_slug_s`|X|
+| [Bounding Box](#bounding-box)				| `solr_geom`|X|
 | [Solr Year](#solr-year)					| `solr_year_i`||X|
 | [Creator](#creator)						| `dc_creator_sm`||X|
 | [Description](#description)				| `dc_description_s`||X|
