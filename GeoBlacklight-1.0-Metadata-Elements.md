@@ -15,7 +15,7 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | [Description](#description)				| `dc_description_s`||X|
 | [Format](#format)							| `dc_format_s`||X|
 | [Language](#language)						| `dc_language_sm`|||
-| [Publisher](#publisher)					| `dc_publisher_sm`|||
+| [Publisher](#publisher)					| `dc_publisher_s`|||
 | [Source](#source)							| `dc_source_sm`|||
 | [Subject](#subject)						| `dc_subject_sm`||X|
 | [Type](#type)								| `dc_type_s`|||
