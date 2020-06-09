@@ -28,6 +28,7 @@
 * [JSON Format](JSON-format)
 * [External References](External-references)
 * [Metadata in the GeoBlacklight Application](Metadata-in-the-GeoBlacklight-Application)
+* [Custom Metadata Fields in Use](Custom-Metadata-Fields)
 #### Metadata Workflows
 1. [Writing metadata](Writing-metadata)
 1. [Transforming metadata](Transforming-metadata)
