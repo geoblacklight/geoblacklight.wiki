@@ -80,6 +80,8 @@ Examples:
 * `b1g_centroid_ss`
 * `nyu_addl_downloads_s`
 
+See the [Custom Metadata Fields in Use](Custom-Metadata-Fields-in-Use) page for a list of the custom fields currently in use.
+
 ## Identifiers vs. Slugs vs. Layer_ID
 
 An **identifier** is a unique identifier for layer as a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). It should be globally unique across all institutions, assumed not to be end-user visible, and is usually of the form `http://institution/id`. Some examples of identifiers include:
