@@ -82,6 +82,15 @@ Examples:
 
 See the [Custom Metadata Fields in Use](Custom-Metadata-Fields-in-Use) page for a list of the custom fields currently in use.
 
+### Deprecated Fields
+Fields are occasionally deprecated during revisions of the GeoBlacklight Metadata Schema. These deprecated fields may occur in older metadata records.
+
+* `uuid`
+* `dc_relation_sm`
+* `georss_box_s`
+* `georss_point_s`
+* `georss_polygon_s`
+
 ## Identifiers vs. Slugs vs. Layer_ID
 
 An **identifier** is a unique identifier for layer as a [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier). It should be globally unique across all institutions, assumed not to be end-user visible, and is usually of the form `http://institution/id`. Some examples of identifiers include:
