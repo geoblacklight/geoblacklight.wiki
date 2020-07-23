@@ -174,7 +174,7 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | Controlled Vocabulary			| [Format Controlled Vocabulary](Format-values)|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "Shapefile"|
-| Commentary | A long list of formats is available here. The most important thing to remember about A long list of formats is available [here.](Format-values) The most important thing to remember about the `dc_format_s` field is that it is required for Download functionality. Whatever value is in the `dc_format_s` field will show up as text in the Download widget, unless the application has local customizations.|
+| Commentary | A long list of formats is available [here.](Format-values) The most important thing to remember about the `dc_format_s` field is that it is required for Download functionality. Whatever value is in the `dc_format_s` field will show up as text in the Download widget, unless the application has local customizations.|
 
 ### Language
 | Label							| Language|
