@@ -7,5 +7,6 @@ Because GeoBlacklight was built using Ruby on Rails and Blacklight, many local c
 - [Adding Index Maps](https://github.com/geoblacklight/geoblacklight/wiki/Adding-index-maps)
 - [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
 - [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
+- [Render line breaks or HTML from the Description field](https://github.com/geoblacklight/geoblacklight/wiki/Render-line-breaks-or-HTML-from-the-Description-field)
 
 For more information about customizing Blacklight, see the [Blacklight Wiki](https://github.com/projectblacklight/blacklight/wiki).
