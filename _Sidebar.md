@@ -9,7 +9,7 @@
 ## Development
 * [Getting started](Development)
 
-## Customization
+## [Customization](Customization)
 * [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
 * [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
 * [Using the data relations widget](https://github.com/geoblacklight/geoblacklight/wiki/Using-data-relations-widget)
@@ -19,6 +19,7 @@
 * [Adding Mirador IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-IIIF-Manifest-Viewer)
 * [Adding GeoPackages](https://github.com/geoblacklight/geoblacklight/wiki/Accessing-Raster-and-Vector-Layers-in-GeoPackages)
 * [Adding or Editing SVG Icons](https://github.com/geoblacklight/geoblacklight/wiki/Adding-SVG-icons)
+* [Render line breaks or HTML from the Description field](https://github.com/geoblacklight/geoblacklight/wiki/Render-line-breaks-or-HTML-from-the-Description-field)
 
 ##  [Metadata](Metadata)
 
