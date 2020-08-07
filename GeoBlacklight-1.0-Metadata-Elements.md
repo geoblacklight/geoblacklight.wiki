@@ -279,8 +279,8 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | Entry Guidelines				| See [External References](External-references)|
 | Controlled Vocabulary			| [References URIs](External-references)|
 | Element Set					| DCMI Metadata Terms|
-| Example						| `"dct_references_s": "{\"http://schema.org/url\":\"http://purl.stanford.edu/bm662dm5913\",\"http://schema.org/downloadUrl\":\"http://stacks.stanford.edu/file/druid:bm662dm5913/data.zip\"}"`|
-| Commentary | All of the external links for the resource are added to the `dct_references_s` field as a serialized JSON array of key/value pairs.|
+| Example						|`"dct_references_s": "{\"http://schema.org/url\":\"http://purl.stanford.edu/bm662dm5913\",\"http://schema.org/downloadUrl\":\"http://stacks.stanford.edu/file/druid:bm662dm5913/data.zip\"}"`|
+| Commentary | All of the external links for the resource are added to the `dct_references_s` field as a serialized JSON array of key/value pairs. The download key/value pair is unique, because the value can be an array. [See this Multiple Downloads guide for more information.](https://github.com/geoblacklight/geoblacklight/wiki/Multiple-Download-Links)|
 
 
 
