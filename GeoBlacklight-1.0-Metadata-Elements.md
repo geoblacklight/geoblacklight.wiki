@@ -167,14 +167,14 @@ This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 | Label							| Format|
 |:------------------------------|:---------------------------------------------------------|
 | uri							| `dc_format_s`|
-| Required						| yes, if download link is included |
+| Required						| yes, if download link is included AND if download URL is configured as a single key:value pair|
 | Type							| string|
-| Description					| This indicates the file format of the data. If a download link is included, this value shows up on the item page display in the download widget|
+| Description					| This indicates the file format of the data. If a download link is included, this value displays on the item page in the button under the download widget|
 | Entry Guidelines				| Choose from set values (see Format list)|
 | Controlled Vocabulary			| [Format Controlled Vocabulary](Format-values)|
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "Shapefile"|
-| Commentary | A long list of formats is available [here.](Format-values) The most important thing to remember about the `dc_format_s` field is that it is required for Download functionality. Whatever value is in the `dc_format_s` field will show up as text in the Download widget, unless the application has local customizations.|
+| Commentary | A long list of formats is available [here.](Format-values) The most important thing to remember about the `dc_format_s` field is that it is required for Download functionality if using a single value string for downloads. (pre-GeoBlacklight version 3.0). [See the Multiple Downloads guide for more details](https://github.com/geoblacklight/geoblacklight/wiki/Multiple-Download-Links)|
 
 ### Language
 | Label							| Language|
