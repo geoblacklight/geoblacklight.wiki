@@ -14,7 +14,7 @@ Beginning with GeoBlacklight version 3, multiple download links and file formats
 1. Make the value for the download URI (`http://schema.org/downloadUrl`) into an array. This means it is enclosed in [square brackets]. 
 2. Create one or more objects inside the array. These are enclosed in {curly brackets}.
 3. Inside the object, define two `key:value` pairs separated by a comma. 
-4. Enclose each key and each value in parentheses.:
+4. Enclose each key and each value in double quotes:
   * key 1 - `"url":"https://example.com"`
   * key 2 - `"label":"Shapefile"`
 
