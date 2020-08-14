@@ -13,7 +13,7 @@
 * [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
 * [Configuring Leaflet for retina displays](Configuring-Leaflet-for-retina-displays)
 * [Using the data relations widget](https://github.com/geoblacklight/geoblacklight/wiki/Using-data-relations-widget)
-* [Adding index maps](https://github.com/geoblacklight/geoblacklight/wiki/Configuring-Index-Maps-for-Use-in-GeoBlacklight)
+* [Configuring Index Maps](https://github.com/geoblacklight/geoblacklight/wiki/Configuring-Index-Maps-for-Use-in-GeoBlacklight)
 * [Switching the default basemap](https://github.com/geoblacklight/geoblacklight/wiki/Switching-default-basemap)
 * [Adding support for item images](https://github.com/geoblacklight/geoblacklight/wiki/Adding-support-for-item-images)
 * [Adding Mirador IIIF manifest viewer](https://github.com/geoblacklight/geoblacklight/wiki/Adding-Mirador-IIIF-Manifest-Viewer)
