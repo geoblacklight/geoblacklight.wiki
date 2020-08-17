@@ -28,6 +28,7 @@
 * [GeoBlacklight Metadata Elements](GeoBlacklight-1.0-Metadata-Elements)
 * [JSON Format](JSON-format)
 * [External References](External-references)
+* [Multiple Downloads](multiple-download-links)
 * [Metadata in the GeoBlacklight Application](Metadata-in-the-GeoBlacklight-Application)
 * [Custom Metadata Fields in Use](Custom-Metadata-Fields-in-Use)
 #### Metadata Workflows
