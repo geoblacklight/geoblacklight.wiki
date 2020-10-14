@@ -15,3 +15,5 @@
 1. [Publishing metadata in Solr](Publishing-metadata-in-Solr)
 * [Workflow examples](Workflow-examples)
 * [Metadata Tools and Resources](Metadata-tools-and-resources)
+
+#### [Metadata Schema Workgroup](https://github.com/geoblacklight/geoblacklight/wiki/Metadata-Schema-Workgroup)
