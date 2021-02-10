@@ -16,7 +16,7 @@ These scripts can be downloaded and used locally for creating, transforming, and
 * Overview: A JSON file for validating the structural form of the GBL metadata
 
 #### [Convert MARC files to GeoBlacklight Metadata files](https://github.com/mjanowiecki/geoportal/wiki)
-* Overview:This is a preliminary workflow to convert MARC metadata for historic and print maps into JSON metadata according to the GeoBlacklight 1.0 Metadata Schema.
+* Overview: This is a preliminary workflow to convert MARC metadata for historic and print maps into JSON metadata according to the GeoBlacklight 1.0 Metadata Schema.
 * Requirements: Python
 * Originator: Johns Hopkins University
 * Related resource: [Johns Hopkins University Geoportal Metadata Application Profile (JHU-GMAP) 1.0](https://github.com/jhu-data-services/GeoBlacklightMetadata)
