@@ -15,6 +15,8 @@ These scripts can be downloaded and used locally for creating, transforming, and
 #### [JSON Schema](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.json)
 * Overview: A JSON file for validating the structural form of the GBL metadata
 
+#### [Johns Hopkins University Geoportal Metadata Application Profile (JHU-GMAP) 1.0](https://github.com/jhu-data-services/GeoBlacklightMetadata)
+
 ### Integrated applications
 These tools were built as part of automated workflows for specific repositories
 
