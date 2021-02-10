@@ -16,6 +16,9 @@ These scripts can be downloaded and used locally for creating, transforming, and
 * Overview: A JSON file for validating the structural form of the GBL metadata
 
 #### [Johns Hopkins University Geoportal Metadata Application Profile (JHU-GMAP) 1.0](https://github.com/jhu-data-services/GeoBlacklightMetadata)
+* Overview: Detailed descriptions of fields and workflows
+* Requirements: Python
+* Originator: Johns Hopkins University
 
 ### Integrated applications
 These tools were built as part of automated workflows for specific repositories
