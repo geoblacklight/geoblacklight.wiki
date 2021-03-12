@@ -1,6 +1,6 @@
 To bootstrap a new GeoBlacklight Rails application
 
-    $ rails new app-name -m https://raw.githubusercontent.com/geoblacklight/geoblacklight/master/template.rb
+    $ DISABLE_SPRING=1 rails new app-name -m https://raw.githubusercontent.com/geoblacklight/geoblacklight/main/template.rb
     
 Then:
 
