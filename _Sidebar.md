@@ -8,6 +8,7 @@
 
 ## Development
 * [Getting started](Development)
+* [Development Roadmap](Development-Roadmap)
 
 ## [Customization](Customization)
 * [Adding Leaflet controls](Adding-Leaflet-control-customization-to-GeoBlacklight)
