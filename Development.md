@@ -1,6 +1,15 @@
 ## Getting Started with Development
 
 This guide is meant to be an overview of running a local instance of GeoBlacklight, making small changes to it, and seeing how those changes look. It assumes that you already have the dependencies installed. For a more in-depth guide to development, see the [series of tutorials on the GeoBlacklight project website.](https://geoblacklight.org/tutorials.html) 
+--------
+Software you should have installed on your development computer
+* Ruby > 2.6.6
+* Rails > 6.0
+* Git
+* Java > 1.8 (Download JDK for local Solr server)
+* Node.js > 14.15 LTS
+* Yarn > 1.13
+---------
 
 To set up a working space, navigate to where you'd like to put your test GeoBlacklight app and then clone the repository
 ```
