@@ -1,3 +1,5 @@
+## Notice 2022: This information was used to develop the latest metadata schema, Aardvark, and may be out of date.
+
 If an organization wishes to implement a custom metadata field for their GeoBlacklight instance, the naming schema should reference the organization and be developed as follows:
 
 "organization_element_name_solrfieldtype"
