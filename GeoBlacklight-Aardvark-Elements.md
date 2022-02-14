@@ -1,0 +1,1 @@
+The latest metadata schema is called Aardvark and is documented on the OpenGeoMetadata website: https://opengeometadata.github.io
