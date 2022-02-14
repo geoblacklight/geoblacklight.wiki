@@ -1,3 +1,5 @@
+This page describes how GeoBlacklight uses the metadata fields for the legacy schema, Metadata 1.0
+
 The metadata drives many functions and display in the GeoBlacklight application. The following table indicates which elements will cause errors if missing in the metadata and how each interacts with a default installation of GeoBlacklight:
 
 |Element name         |Application errors if missing value                                                 |Application interaction                                                           |
