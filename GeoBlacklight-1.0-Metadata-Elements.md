@@ -1,3 +1,5 @@
+## Note: This is a legacy format. As of 2022, the GeoBlacklight Community now recommends using the Aardvark schema documented on [OpenGeoMetadata](https://opengeometadata.github.io)
+
 This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
 ## Brief
 
