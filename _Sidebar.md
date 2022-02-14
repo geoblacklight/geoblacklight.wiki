@@ -5,6 +5,7 @@
 * [Contributing to the project](Contributing)
 * [Installation](Installation)
 * [Upgrading to GeoBlacklight 2.0](GeoBlacklight-2.0-Upgrade-Guide)
+* [Upgrading to GeoBlacklight 4.0](GeoBlacklight-4.0-Upgrade-Guide)
 
 ## Development
 * [Getting started](Development)
