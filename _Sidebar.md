@@ -39,6 +39,7 @@
 1. [Writing metadata](Writing-metadata)
 1. [Transforming metadata](Transforming-metadata)
 1. [Publishing metadata in Solr](Publishing-metadata-in-Solr)
+1. [Converting from 1.0 to Aardvark](Converting-from-1.0-to-Aardvark)
 * [Workflow examples](Workflow-examples)
 * [Metadata Tools and Resources](Metadata-tools-and-resources)
 
