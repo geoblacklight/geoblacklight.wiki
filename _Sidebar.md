@@ -29,6 +29,7 @@
 #### Metadata Application Profile
 * [What is GeoBlacklight Metadata?](GeoBlacklight-Metadata)
 * [GeoBlacklight Metadata 1.0 Elements](GeoBlacklight-1.0-Metadata-Elements)
+* [GeoBlacklight Metadata Aardvarkk Elements](GeoBlacklight-Aardvark-Elements)
 * [JSON Format](JSON-format)
 * [External References](External-references)
 * [Multiple Downloads](multiple-download-links)
