@@ -18,10 +18,17 @@ GeoBlacklight's Solr configuration files are updated to support the Aardvark's m
 #### Application Configuration
 Review the configuration files for your GBL instance. You will need to update your `settings.yml` file and `catalog_controller.rb` file to use the new Aardvark field mappings. See the default versions of these files in GeoBlacklight v4 and alter your files as necessary:
 
-* [settings.yml](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/settings.yml)
-* [catalog_controller.rb](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb)
+* [settings.yml](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/settings.yml) / Details below
+* [catalog_controller.rb](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) / Details below
 
 You will also need to search your local application code for any old `Settings.FIELDS.X` mappings and update them as necessary.
+
+#### settings.yml
+List of GBL v4 settings.yml changes:
+
+* Solr field mappings: Settings.FIELDS
+* Relationships to display: Settings.RELATIONSHIPS_SHOWN
+* Parent/Child SVG Icon titles (https://github.com/geoblacklight/geoblacklight/pull/1166/files)
 
 GeoBlacklight's "Map" view is still the default search result view in GBL v4, but a GBL v3 catalog_controller.rb needs
 
