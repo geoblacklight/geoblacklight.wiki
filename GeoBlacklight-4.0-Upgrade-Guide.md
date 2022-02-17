@@ -18,19 +18,29 @@ GeoBlacklight's Solr configuration files are updated to support the Aardvark's m
 #### Application Configuration
 Review the configuration files for your GBL instance. You will need to update your `settings.yml` file and `catalog_controller.rb` file to use the new Aardvark field mappings. See the default versions of these files in GeoBlacklight v4 and alter your files as necessary:
 
-* [settings.yml](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/settings.yml) / Details below
-* [catalog_controller.rb](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) / Details below
-
 You will also need to search your local application code for any old `Settings.FIELDS.X` mappings and update them as necessary.
 
 #### settings.yml
-List of GBL v4 settings.yml changes:
+List of GBL v4 [settings.yml](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/settings.yml) changes:
 
 * Solr field mappings: Settings.FIELDS
 * Relationships to display: Settings.RELATIONSHIPS_SHOWN
 * Parent/Child SVG Icon titles (https://github.com/geoblacklight/geoblacklight/pull/1166/files)
 
-GeoBlacklight's "Map" view is still the default search result view in GBL v4, but a GBL v3 catalog_controller.rb needs
+#### catalog_controller.rb
+
+List of GBL v4 [catalog_controller.rb] (https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) changes:
+
+* config.default_document_solr_params / Using Settings.FIELDS.ID now
+* config.view defaults / Adds the "map" split view for catalog#index
+* config.add_facet_field(s) / Mapped to Aardvark fields
+* config.add_index_field(s) / Mapped to Aardvark fields
+* config.add_show_field(s) / Mapped to Aardvark fields, many non-activated optional fields added too
+* config.add_sort_field(s) / Mapped to Aardvark fields
+
+#### locales
+
+* config/locales/geoblacklight.en.yml - added relations entries
 
 #### Homepage
 The `_homepage_text.html.erb` view partial has been updated to use a view component for rendering the featured facets feature. You should update any local customizations to this file to use the components.
