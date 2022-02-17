@@ -40,7 +40,7 @@ List of GBL v4 [catalog_controller.rb](https://github.com/geoblacklight/geoblack
 
 #### locales
 
-List of GBL v4 [config/locales/geoblacklight.en.yml](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) changes:
+List of GBL v4 [config/locales/geoblacklight.en.yml](https://github.com/geoblacklight/geoblacklight/blob/main/config/locales/geoblacklight.en.yml) changes:
 
 * additional relations entries
 
