@@ -29,7 +29,7 @@ List of GBL v4 [settings.yml](https://github.com/geoblacklight/geoblacklight/blo
 
 #### catalog_controller.rb
 
-List of GBL v4 [catalog_controller.rb] (https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) changes:
+List of GBL v4 [catalog_controller.rb](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) changes:
 
 * config.default_document_solr_params / Using Settings.FIELDS.ID now
 * config.view defaults / Adds the "map" split view for catalog#index
@@ -40,7 +40,9 @@ List of GBL v4 [catalog_controller.rb] (https://github.com/geoblacklight/geoblac
 
 #### locales
 
-* config/locales/geoblacklight.en.yml - added relations entries
+List of GBL v4 [config/locales/geoblacklight.en.yml](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) changes:
+
+* additional relations entries
 
 #### Homepage
 The `_homepage_text.html.erb` view partial has been updated to use a view component for rendering the featured facets feature. You should update any local customizations to this file to use the components.
