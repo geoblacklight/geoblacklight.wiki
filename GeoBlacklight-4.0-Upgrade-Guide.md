@@ -44,5 +44,9 @@ List of GBL v4 [config/locales/geoblacklight.en.yml](https://github.com/geoblack
 
 * additional relations entries
 
+#### stylesheets
+
+GBL v4 no longer vendorizes the [leaflet-label]( stylesheet. Check your local stylesheet files and remove any `*= require leaflet-label` or `@import 'leaflet-label';` lines.
+
 #### Homepage
 The `_homepage_text.html.erb` view partial has been updated to use a view component for rendering the featured facets feature. You should update any local customizations to this file to use the components.
