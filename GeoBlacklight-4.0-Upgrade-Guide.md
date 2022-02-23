@@ -26,6 +26,7 @@ List of GBL v4 [settings.yml](https://github.com/geoblacklight/geoblacklight/blo
 * Solr field mappings: Settings.FIELDS
 * Relationships to display: Settings.RELATIONSHIPS_SHOWN
 * Parent/Child SVG Icon titles (https://github.com/geoblacklight/geoblacklight/pull/1166/files)
+* Viewer Controls: Settings.LEAFLET.VIEWERS.*.CONTROLS
 
 #### catalog_controller.rb
 
