@@ -15,6 +15,8 @@ Migrate your Solr documents from the GBLv1 metadata standard to Aardvark. Contac
 #### Apache Solr 
 GeoBlacklight's Solr configuration files are updated to support the Aardvark's metadata element list. See the default versions of schema.xml and solrconfig.xml and update your local files as necessary.
 
+Geoblacklight now requires Solr 8.3 or higher.
+
 #### Application Configuration
 Review the configuration files for your GBL instance. You will need to update your `settings.yml` file and `catalog_controller.rb` file to use the new Aardvark field mappings. See the default versions of these files in GeoBlacklight v4 and alter your files as necessary:
 
