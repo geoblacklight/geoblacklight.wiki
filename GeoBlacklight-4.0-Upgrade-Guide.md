@@ -20,7 +20,7 @@ Review the configuration files for your GBL instance. You will need to update yo
 
 You will also need to search your local application code for any old `Settings.FIELDS.X` mappings and update them as necessary.
 
-#### settings.yml
+##### settings.yml
 List of GBL v4 [settings.yml](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/settings.yml) changes:
 
 * Solr field mappings: Settings.FIELDS
@@ -28,7 +28,7 @@ List of GBL v4 [settings.yml](https://github.com/geoblacklight/geoblacklight/blo
 * Parent/Child SVG Icon titles (https://github.com/geoblacklight/geoblacklight/pull/1166/files)
 * Viewer Controls: Settings.LEAFLET.VIEWERS.*.CONTROLS
 
-#### catalog_controller.rb
+##### catalog_controller.rb
 
 List of GBL v4 [catalog_controller.rb](https://github.com/geoblacklight/geoblacklight/blob/main/lib/generators/geoblacklight/templates/catalog_controller.rb) changes:
 
@@ -39,15 +39,19 @@ List of GBL v4 [catalog_controller.rb](https://github.com/geoblacklight/geoblack
 * config.add_show_field(s) / Mapped to Aardvark fields, many non-activated optional fields added too
 * config.add_sort_field(s) / Mapped to Aardvark fields
 
-#### locales
+##### locales
 
 List of GBL v4 [config/locales/geoblacklight.en.yml](https://github.com/geoblacklight/geoblacklight/blob/main/config/locales/geoblacklight.en.yml) changes:
 
 * additional relations entries
 
-#### stylesheets
+##### stylesheets
 
 GBL v4 no longer vendorizes the `leaflet-label` stylesheet. Check your local stylesheet files and remove any `*= require leaflet-label` or `@import 'leaflet-label';` lines.
+
+##### javascripts
+
+GBL v4 adds a new Leaflet control: [Leaflet.fullzoom](https://github.com/Leaflet/Leaflet.fullscreen). If you previously added this feature to your local GBL instance, you'll want to remove your custom implementation. This control can be added to your maps via the `settings.yml` file.
 
 #### Homepage
 The `_homepage_text.html.erb` view partial has been updated to use a view component for rendering the featured facets feature. You should update any local customizations to this file to use the components.
