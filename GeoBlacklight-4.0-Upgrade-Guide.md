@@ -41,6 +41,8 @@ List of GBL v4 [catalog_controller.rb](https://github.com/geoblacklight/geoblack
 * config.add_show_field(s) / Mapped to Aardvark fields, many non-activated optional fields added too
 * config.add_sort_field(s) / Mapped to Aardvark fields
 
+Migrating from GBL v3 to v4, you'll need to remove your `config.add_show_tools_partial :web_services...` line and add the new `def web_services` method, too.
+
 ##### locales
 
 List of GBL v4 [config/locales/geoblacklight.en.yml](https://github.com/geoblacklight/geoblacklight/blob/main/config/locales/geoblacklight.en.yml) changes:
